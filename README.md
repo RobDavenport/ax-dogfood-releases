@@ -1,2 +1,29 @@
-# ax-dogfood-releases
-Verified public playtest downloads for AX Dogfood games
+# AX Dogfood playtest downloads
+
+## Play the latest builds
+
+[Latest release](https://github.com/RobDavenport/ax-dogfood-releases/releases/latest) · [Build ac18322634531ac6](https://github.com/RobDavenport/ax-dogfood-releases/releases/tag/ax-pack-ac18322634531ac6) · **[Download the game pack](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-ac18322634531ac6/AX-Games-c7082578b3b7-ac18322634531ac6.zip)** · **[Windows Console c7082578b3b7](https://github.com/nethercore-systems/nethercore-ax/releases/download/ax-playtest-c7082578b3b7/Nethercore-AX-Console-c7082578b3b7-windows-x64.zip)** · [Match settings and multiplayer](PLAY.md)
+
+Extract the ZIP for **7 games**, one `.axrom` each. Everyone uses Windows x64 Console **c7082578b3b7** — download it from the link above and keep `ax-console.pair` beside it. Older Console builds report **Invalid or unsupported ROM** on some cartridges. Run `ax-console.exe --version` to confirm it prints **c7082578b3b7** (SHA-256 `3c35ddb21197424f54e40c75b7f7d989883eb5f566f99bdf7c26dbd87453811b`). Only the host needs the games. Open a cartridge, choose **Play locally**, click in the game and press **Enter**. No session file is needed.
+
+For **Fantasy Fighter** training, try `pair=1` and `dummy=5`. For **Kill Circuit** practice, try `duration_seconds=90`. For **Untitled Frontier RPG**, set **Seed** to `7` for the documented solo or co-op run. Enter each name and value separately under **Match settings → Game parameters → Add by name** where offered.
+
+| Controls | Suggested setup |
+| --- | --- |
+| Bankshot Bay | Two drivers |
+| Fantasy Fighter | Keyboard training |
+| Kill Circuit | Solo vs. bot |
+| Redline ZERO | Solo lap |
+| Resonance | Solo · beat-synced puzzle |
+| Untitled Frontier RPG | Solo or 2–4 co-op |
+| XENOHAZARD | Pressure · 1–4 players |
+
+**Night Shift** is awaiting a successful full-store export. The intact cartridge exceeds the AX size limit.
+
+The publisher checks every minute while the workstation is awake and signed in. All cartridges passed startup and graphics checks on AX c7082578b3b7 and the linked Windows Console.
+
+Pack SHA-256 `624ab2fa8aff7bbb699710079b947a1d382b065f06c1e85ce68447a03ff7019b`
+
+## About
+
+This public repository hosts verified playtest downloads only. Game source, design notes and operations remain in private repositories.
