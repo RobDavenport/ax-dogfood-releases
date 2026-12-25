@@ -19,12 +19,14 @@ That message means the `.axrom` was opened with an older `ax-console.exe` that c
 | Kill Circuit | Choose `practice` for a bot duel. | Choose `deathmatch` for two to four players. |
 | Redline ZERO (`overdrive.axrom`) | Choose `trial` for a solo lap. | Choose `battle` for two drivers. |
 | Resonance | Choose `solo` with one player. | Duet and versus are not in the R1 prototype yet. |
-| [XENOHAZARD](#xenohazard) | Choose `pressure` for one player. | Choose two to four players, each on a separate team. |
+| [XENOHAZARD](#xenohazard) | Choose `halls` (default) for Switchback or `pressure` for the four-deck campaign. | Choose two to four players, each on a separate team. |
 | Untitled Frontier RPG | Choose `solo` with one player or `coop` with 2–4 players. | Choose `coop` with 2–4 players and try seed 7. |
 
 ### XENOHAZARD
 
-Open `xenohazard.axrom`. Try two seats and seed **2**. Bring everyone to the far lock. Move with **WASD**, aim with the **arrow keys**, fire with **Space** and reload with **E**. Use **Q** to interact or hold it beside a downed teammate for one second to stabilize them. On a controller, use the left and right sticks to move and aim.
+Open `xenohazard.axrom`. The default mode `halls` starts Switchback; choose `pressure` in Match settings for the four-deck campaign. One to four seats are supported; local P2–P4 need gamepads, so press **F8** to seat connected pads. Try Switchback with seed **2** first.
+
+Move the mouse to turn and aim, **WASD** to strafe, **left click** or **Space** to fire, **Q** to sprint with the weapon down, hold **F** for 0.6 seconds to use a letter or stabilize a casualty, **R** to reload, **C** at the debrief to retry, **R** to roll a new plan, and **Z** to call D01 in a smaller squad. The cursor hides during play; results, Esc and switching away release it. After switching back, click inside the game or press **F8** to resume mouse look; the resume click does not fire. On a controller, use the left and right sticks to move and aim. The `pressure` campaign runs Pressure Door, Black Start, Last One Out and Quarantine Line; unlocks last for the Console session and there is no persistent campaign save yet.
 
 ### Resonance
 
