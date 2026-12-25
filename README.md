@@ -2,7 +2,7 @@
 
 ## Play the latest builds
 
-[Latest release](https://github.com/RobDavenport/ax-dogfood-releases/releases/latest) · [Build 4b8bdd74bf56c4a0](https://github.com/RobDavenport/ax-dogfood-releases/releases/tag/ax-pack-4b8bdd74bf56c4a0) · **[Download everything — Windows Console + 7 games](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-4b8bdd74bf56c4a0/AX-Playtest-c7082578b3b7-4b8bdd74bf56c4a0.zip)** · [Game pack only](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-4b8bdd74bf56c4a0/AX-Games-c7082578b3b7-4b8bdd74bf56c4a0.zip) · **[Windows Console c7082578b3b7](https://github.com/nethercore-systems/nethercore-ax/releases/download/ax-playtest-c7082578b3b7/Nethercore-AX-Console-c7082578b3b7-windows-x64.zip)** · [Match settings and multiplayer](PLAY.md)
+[Latest release](https://github.com/RobDavenport/ax-dogfood-releases/releases/latest) · [Build 6fcef9f67f8b9d18](https://github.com/RobDavenport/ax-dogfood-releases/releases/tag/ax-pack-6fcef9f67f8b9d18) · **[Download everything — Windows Console + 7 games](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-6fcef9f67f8b9d18/AX-Playtest-c7082578b3b7-6fcef9f67f8b9d18.zip)** · [Game pack only](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-6fcef9f67f8b9d18/AX-Games-c7082578b3b7-6fcef9f67f8b9d18.zip) · **[Windows Console c7082578b3b7](https://github.com/nethercore-systems/nethercore-ax/releases/download/ax-playtest-c7082578b3b7/Nethercore-AX-Console-c7082578b3b7-windows-x64.zip)** · [Match settings and multiplayer](PLAY.md)
 
 The **Playtest bundle** contains `ax-console.exe`, `ax-console.pair`, `README.md`, `PLAY.md` and all **7 games**, one `.axrom` each. Extract it and run `ax-console.exe`. Older Console builds report **Invalid or unsupported ROM** on some cartridges; run `ax-console.exe --version` to confirm it prints **c7082578b3b7** (SHA-256 `3c35ddb21197424f54e40c75b7f7d989883eb5f566f99bdf7c26dbd87453811b`). Only the host needs the games. Open a cartridge, choose **Play locally**, click in the game and press **Enter**. No session file is needed.
 
@@ -22,7 +22,7 @@ For **Fantasy Fighter** training, try `pair=1` and `dummy=5`. For **Kill Circuit
 
 The publisher checks every minute while the workstation is awake and signed in. All cartridges passed startup and graphics checks on AX c7082578b3b7 and the linked Windows Console.
 
-Pack SHA-256 `92dc2e98056aac533f3d1ad697a5d446378abf3cebe9def751372624a40d2933`
+Pack SHA-256 `e765b00cde7529c9466e5223cfbfa461b7c39256ecb4c85be8fcedcdf41556e8`
 
 ## About
 
