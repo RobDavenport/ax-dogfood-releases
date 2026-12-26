@@ -2,7 +2,7 @@
 
 ## Play the latest builds
 
-**[Windows Console e8e6639bf897](https://github.com/nethercore-systems/nethercore-ax/releases/download/ax-playtest-e8e6639bf897/Nethercore-AX-Console-e8e6639bf897-windows-x64.zip)** · [How to play with friends](https://github.com/RobDavenport/ax-dogfood-releases/blob/main/PLAY.md#play-with-friends) · [Build 6ad03f6e4f0f0fad](https://github.com/RobDavenport/ax-dogfood-releases/releases/tag/ax-pack-6ad03f6e4f0f0fad)
+**[Windows Console e8e6639bf897](https://github.com/nethercore-systems/nethercore-ax/releases/download/ax-playtest-e8e6639bf897/Nethercore-AX-Console-e8e6639bf897-windows-x64.zip)** · [How to play with friends](https://github.com/RobDavenport/ax-dogfood-releases/blob/main/PLAY.md#play-with-friends) · [Build c07b42ad24180750](https://github.com/RobDavenport/ax-dogfood-releases/releases/tag/ax-pack-c07b42ad24180750)
 
 **Joining a friend?** Download just Console. Extract the ZIP, keep `ax-console.pair` beside `ax-console.exe`, then press **Ctrl+V** in **My games** to paste a private invite from a trusted host. Check the host and game before choosing **Play once**. The host sends the game.
 
@@ -10,15 +10,15 @@
 
 | Download one game | Try this first | Controls |
 | --- | --- | --- |
-| [Bankshot Bay](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-6ad03f6e4f0f0fad/bankshot-bay.axrom) | Two drivers | W/S to drive, arrows to aim, Space to fire. |
-| [Fantasy Fighter](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-6ad03f6e4f0f0fad/fantasy-fighter.axrom) | Keyboard training | I, O and P for light, medium and heavy attacks. |
-| [Kill Circuit](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-6ad03f6e4f0f0fad/kill-circuit.axrom) | Solo vs. bot | WASD to move, mouse to aim, left click to fire. Click or press F8 to resume mouse look. |
-| [Redline ZERO](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-6ad03f6e4f0f0fad/overdrive.axrom) | Solo lap | W to accelerate, A/D to steer, R to reset. |
-| [Resonance](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-6ad03f6e4f0f0fad/resonance.axrom) | Solo · beat-synced puzzle | Arrows or WASD move, Up or Q rotates, Space hard drops, E pauses. |
-| [Untitled Frontier RPG](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-6ad03f6e4f0f0fad/untitled-frontier-rpg.axrom) | Solo or 2–4 co-op | WASD move, mouse looks, Space/E/Q/F/R/C/Z/X skills, G interacts. |
-| [XENOHAZARD](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-6ad03f6e4f0f0fad/xenohazard.axrom) | Switchback · 1–4 players | Mouse turns and aims, WASD strafes, left click or Space fires, Q sprints, F uses, R reloads, Z calls D01. |
+| [Bankshot Bay](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-c07b42ad24180750/bankshot-bay.axrom) | Two drivers | W/S to drive, arrows to aim, Space to fire. |
+| [Fantasy Fighter](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-c07b42ad24180750/fantasy-fighter.axrom) | Keyboard training | I, O and P for light, medium and heavy attacks. |
+| [Kill Circuit](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-c07b42ad24180750/kill-circuit.axrom) | Solo vs. bot | WASD to move, mouse to aim, left click to fire. Click or press F8 to resume mouse look. |
+| [Redline ZERO](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-c07b42ad24180750/overdrive.axrom) | Solo lap | W to accelerate, A/D to steer, R to reset. |
+| [Resonance](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-c07b42ad24180750/resonance.axrom) | Solo · beat-synced puzzle | Arrows or WASD move, Up or Q rotates, Space hard drops, E pauses. |
+| [Untitled Frontier RPG](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-c07b42ad24180750/untitled-frontier-rpg.axrom) | Solo or 2–4 co-op | WASD move, mouse looks, Space/E/Q/F/R/C/Z/X skills, G interacts. |
+| [XENOHAZARD](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-c07b42ad24180750/xenohazard.axrom) | Switchback · 1–4 players | Mouse turns and aims, WASD strafes, left click or Space fires, Q sprints, F uses, R reloads, Z calls D01. |
 
-[Console + all 7 games](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-6ad03f6e4f0f0fad/AX-Playtest-e8e6639bf897-6ad03f6e4f0f0fad.zip) · [All games only](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-6ad03f6e4f0f0fad/AX-Games-e8e6639bf897-6ad03f6e4f0f0fad.zip) · [Latest release](https://github.com/RobDavenport/ax-dogfood-releases/releases/latest)
+[Console + all 7 games](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-c07b42ad24180750/AX-Playtest-e8e6639bf897-c07b42ad24180750.zip) · [All games only](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-c07b42ad24180750/AX-Games-e8e6639bf897-c07b42ad24180750.zip) · [Latest release](https://github.com/RobDavenport/ax-dogfood-releases/releases/latest)
 
 For **Fantasy Fighter** training, try `pair=1` and `dummy=5`. For **Kill Circuit** practice, try `duration_seconds=90`. For **Untitled Frontier RPG**, set **Seed** to `7` for the documented solo or co-op run. Enter each name and value separately under **Match settings → Game parameters → Add by name** where offered.
 
