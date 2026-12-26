@@ -23,14 +23,25 @@ An older Console may not read the new format. Verify the Console hash, download 
 | Kill Circuit | Choose `practice` for a bot duel. | Choose `deathmatch` for two to four players. |
 | Redline ZERO (`overdrive.axrom`) | Choose `trial` for a solo lap. | Choose `battle` for two drivers. |
 | Resonance | Choose `solo` with one player. | Solo only in this playtest. |
-| [XENOHAZARD](#xenohazard) | Choose `halls` (default) for Switchback or `pressure` for the four-deck campaign. | Choose two to four players, each on a separate team. |
+| [XENOHAZARD](#xenohazard) | Choose `campaign` for three stages. Press Z on the list for eight quick runs. | Choose two to four players, each on a separate team. |
 | Untitled Frontier RPG | Choose `solo` with one player or `coop` with 2–4 players. | Choose `coop` with 2–4 players and try seed 7. |
 
 ### XENOHAZARD
 
-Open `xenohazard.axrom`. The default mode `halls` starts Switchback; choose `pressure` in Match settings for the four-deck campaign. One to four seats are supported; local P2–P4 need gamepads, so press **F8** to seat connected pads. Try Switchback with seed **2** first.
+Open `xenohazard.axrom`, choose **campaign** and **Play locally**. Look for **Stages 0/3** and **Outfall**. If you see eight quick runs, tap **Z** on the list. To reproduce the route below, choose **Advanced → Match settings**, set the mode and players, then enter **seed 2** last. Extra local seats need gamepads. **F8** seats connected pads.
 
-Move the mouse to turn and aim, **WASD** to strafe, **left click** or **Space** to fire, **Q** to sprint with the weapon down, hold **F** for 0.6 seconds to use a letter or stabilize a casualty, **R** to reload, **C** at the debrief to retry, **R** to roll a new plan, and **Z** to call D01 in a smaller squad. The cursor hides during play; results, Esc and switching away release it. After switching back, click inside the game or press **F8** to resume mouse look; the resume click does not fire. On a controller, use the left and right sticks to move and aim. The `pressure` campaign runs Pressure Door, Black Start, Last One Out and Quarantine Line; unlocks last for the Console session and there is no persistent campaign save yet.
+**Pick with W/S, change kit on fresh cards with C, deploy with F.** Move with **WASD**, aim with the mouse and fire with **left click** or **Space**. **Q** sprints with your weapon down. **R** reloads. Hold **F** to interact. **Z** calls the drone with fewer than four marines. Friendly fire is live.
+
+**One session, one report.** Allow about 15–30 minutes. If you have five minutes, try Outfall first. All three stages are unlocked.
+
+1. **Outfall** — In Intake on seed 2, plan 1, go north to the first balcony. Aim right across the gap, fire over the rail and step off the red mark. Try the west stairs to the violet valve. It silences perches and opens the shortcut. Follow the gold line to the feeds. Gold first gives health, blue first gives ammo. Blue crosses mark supplies.
+2. **Last Light** — Fit the battery, stay within 9 m of the crawler and hold **F** to unload. Notice when you wait or lose track of it.
+3. **Burn Through** — Shoot the marked nests, watch your ammo and race the breach clock. You can finish after a missed seal.
+4. **Optional** — Tap **Z** on the list for **01 Switchback**, then **F** at its lift for **08 Backhaul**. Compare the bypass in **06 Cold Freight** or the exits in **07 Dead Letter**.
+
+Hold **X** for 0.6 seconds to leave. At a result, **F** continues or retries, **X** returns to the list and **C** starts over. **R** on a stage card or result replaces the layout and clears its checkpoint. Saves last only for this session.
+
+**Before quitting**, tap **X** on each list you played and screenshot the **Field Log**. Tap **X** again to close it. Send one line per stage, even unfinished. Include sector, time, device, seats, any changed seed or plan, one good moment and one problem. Where did aim or the camera let you down? Which route or fight would you replay, and why?
 
 ### Resonance
 
