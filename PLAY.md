@@ -18,11 +18,11 @@ An older Console may not read the new format. Verify the Console hash, download 
 
 | Game | Local setup | Multiplayer |
 | --- | --- | --- |
-| Bankshot Bay | Two drivers minimum. Connect a gamepad for the second local driver. | Choose `map-1-pier-09` with one driver per team. Try seed 9. |
-| Fantasy Fighter | Choose `training` with one player. | Choose `versus` with two to four players. |
+| Bankshot Bay | Two drivers minimum. Connect a gamepad for each additional local driver. | Choose `map-1-pier-09` with two drivers on separate teams. Set the seed last. Try `1234`, then `4321`. |
+| Fantasy Fighter | Choose `training` with one player. Press **Space**, **E**, **Q** for light, medium, heavy. Add **I**, **O**, **P** in Controls to use the alternate layout. | Choose `versus` with two to four players. |
 | Kill Circuit | Choose `practice` for a bot duel. | Choose `deathmatch` for two to four players. |
 | Redline ZERO (`overdrive.axrom`) | Choose `trial` for a solo lap. | Choose `battle` for two drivers. |
-| Resonance | Choose `solo` with one player. | Duet and versus are not in the R1 prototype yet. |
+| Resonance | Choose `solo` with one player. | Solo only in this playtest. |
 | [XENOHAZARD](#xenohazard) | Choose `halls` (default) for Switchback or `pressure` for the four-deck campaign. | Choose two to four players, each on a separate team. |
 | Untitled Frontier RPG | Choose `solo` with one player or `coop` with 2–4 players. | Choose `coop` with 2–4 players and try seed 7. |
 
@@ -34,11 +34,13 @@ Move the mouse to turn and aim, **WASD** to strafe, **left click** or **Space** 
 
 ### Resonance
 
-Open `resonance.axrom` and choose **Play locally** with `solo` and seed **0**. Start solo endless with **Space**, **left mouse** or gamepad South. Move and soft drop with **arrows**, **WASD** or either stick; **Space** hard drops; **E**, right mouse or gamepad East pauses. Build a group of 3+ connected same-color pieces and let the rhythmic sweep clear it on the beat. R1 is a single solo stage; duet, versus and high scores are later checks.
+Open `resonance.axrom` and choose **Play locally** with `solo` and seed **0**. Press **Space**, left mouse or gamepad South to start a three-minute set. Move sideways with **Left/Right**, **A/D** or a stick. **Down** soft drops. **Up**, **Q** or gamepad West rotates. **E**, right mouse or gamepad East pauses.
+
+Connect four or more cells of one color and let the sweep clear them on the beat. Use **Space**, left mouse or gamepad South to hard drop in time with the click. A gold flash means you hit the beat and built your streak.
 
 ### Untitled Frontier RPG
 
-Open `untitled-frontier-rpg.axrom`. Choose `solo` with one player or `coop` with 2–4 players; set **Match settings → Seed** to **7** for the documented Frostmere Shelf run. Move with **WASD**, look with the mouse or arrow keys, use skills 1–8 with **Space, E, Q, F, R, C, Z, X**, cycle targets with **T**, interact with **G**, and swap weapon or close a menu with **1**. Local P2–P4 need gamepads. Cross-launch saving is blocked by the missing public save API; in-session save/load works. Full controls, stations and loop are in the game's `PLAYTEST.md`, linked from the download page.
+Open `untitled-frontier-rpg.axrom`. Choose `solo` with one player or `coop` with 2–4 players. Set **Match settings → Seed** to **7** for the documented Frostmere Shelf run. Move with **WASD**, look with the mouse or arrow keys, use skills 1–8 with **Space, E, Q, F, R, C, Z, X**, cycle targets with **T**, interact with **G**, and swap weapon or close a menu with **1**. Press **2** for the controls and icon legend. Local P2–P4 need gamepads. Saves last only within the current session.
 
 ### Optional presets
 
@@ -46,8 +48,8 @@ Open **Match settings → Game parameters → Add by name**. Type each name exac
 
 | Mode | Parameter | Try | Supported values |
 | --- | --- | --- | --- |
-| Fantasy Fighter training | `pair` | `1` for Ethan vs Malik | `0` (default) or `1` |
-| Fantasy Fighter training | `dummy` | `5` for low guard | Integers from `0` (default) to `5` |
+| Fantasy Fighter training | `pair` | `1` for Ethan vs Malik | `0` or `1` (default) |
+| Fantasy Fighter training | `dummy` | `3` for low guard, `5` for reply or `6` for mixed guard | Integers from `0` (default) to `6` |
 | Kill Circuit practice | `duration_seconds` | `90` for a short round | Whole seconds from `1` to `599`, default `300` |
 
 For the tested presets, choose seed **2** and enter both Fantasy Fighter values together or the single Kill Circuit value.
