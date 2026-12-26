@@ -1,20 +1,24 @@
 # Play the game pack on Windows
 
-[Download the latest verified game pack and matching Windows Console](README.md#play-the-latest-builds)
+[Pick a game or download Windows Console](README.md#play-the-latest-builds)
 
-Everyone needs **the same Console build**. This is an unsigned playtest build for people you trust. Only the host or local player needs the private game pack. The version in the pack filename identifies the export tools. Use the Console linked above for this playtest; `ax-console.exe --version` must print `c7082578b3b7` and SHA-256 `3c35ddb21197424f54e40c75b7f7d989883eb5f566f99bdf7c26dbd87453811b`.
+Use **the same Windows x64 Console** on both PCs. This is an unsigned playtest build for people you trust. Get the Console ZIP from the download page and extract it to a new folder. Keep `ax-console.pair` beside `ax-console.exe`. To check your copy, compare the SHA-256 from `ax-console.exe --version` with the one on that page.
+
+**Joining a friend?** Console is enough. Skip to [Play with friends](#play-with-friends). The host sends you the game.
+
+**Hosting or playing locally?** Click one game title on the public download page to save its `.axrom`. You can also extract the games ZIP or the full bundle. Keep older builds in a separate folder.
 
 ## Play locally
 
-Extract both ZIPs. Start `ax-console.exe`, open one `.axrom` and select **Play locally**. Click inside the game and press **Enter** when ready. For a different setup, open **Match settings** first. These cartridges work without a session file or DevKit.
+Start `ax-console.exe`, open the cartridge and select **Play locally**. Click inside the game and press **Enter** when ready. For a different setup, open **Match settings** first. No session file or DevKit is needed.
 
 ### If a cartridge says "Invalid or unsupported ROM"
 
-That message means the `.axrom` was opened with an older `ax-console.exe` that cannot read the current cartridge format. Close it, download the matching Console from the [download page](README.md#play-the-latest-builds), extract the whole ZIP into a new folder, keep `ax-console.pair` beside `ax-console.exe`, and open the ROMs from the new pack with that copy. Check `ax-console.exe --version`: it must print `c7082578b3b7` and SHA-256 `3c35ddb21197424f54e40c75b7f7d989883eb5f566f99bdf7c26dbd87453811b`.
+An older Console may not read the new format. Verify the Console hash, download the cartridge again from the same release, and open it from that Console. If it still fails, report the game title, build and error. Keep private invites out of the report.
 
 | Game | Local setup | Multiplayer |
 | --- | --- | --- |
-| Bankshot Bay | Two drivers minimum. Connect a gamepad for the second local driver. | Choose `pier-09` with one driver per team. Try seed 9. |
+| Bankshot Bay | Two drivers minimum. Connect a gamepad for the second local driver. | Choose `map-1-pier-09` with one driver per team. Try seed 9. |
 | Fantasy Fighter | Choose `training` with one player. | Choose `versus` with two to four players. |
 | Kill Circuit | Choose `practice` for a bot duel. | Choose `deathmatch` for two to four players. |
 | Redline ZERO (`overdrive.axrom`) | Choose `trial` for a solo lap. | Choose `battle` for two drivers. |
