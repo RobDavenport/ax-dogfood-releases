@@ -21,25 +21,32 @@ An older Console may not read the new format. Verify the Console hash, download 
 | Bankshot Bay | Two drivers minimum. Connect a gamepad for each additional local driver. | Choose `map-1-pier-09` with two drivers on separate teams. Set the seed last. Try `1234`, then `4321`. |
 | Fantasy Fighter | Choose `training` with one player. Press **Space**, **E**, **Q** for light, medium, heavy. Add **I**, **O**, **P** in Controls to use the alternate layout. | Choose `versus` with two to four players. |
 | Kill Circuit | Choose `practice` for a bot duel. | Choose `deathmatch` for two to four players. |
-| Redline ZERO (`overdrive.axrom`) | Choose `trial` for a solo lap. | Choose `battle` for two drivers. |
+| Redline ZERO (`overdrive.axrom`) | Choose `trial` for a solo lap or `playground` for drift practice. | Choose `battle` for two drivers. |
 | Resonance | Choose `solo` with one player. | Solo only in this playtest. |
-| [XENOHAZARD](#xenohazard) | Choose `campaign` for three stages. Press Z on the list for eight quick runs. | Choose two to four players, each on a separate team. |
+| [XENOHAZARD](#xenohazard) | Choose `campaign` with one local player. Press **V** on a stage card for sector drills and **E** for Brood Alert. Press **Z** for eight quick runs. | One human per Console; online squads of two to four use separate Consoles. |
 | Untitled Frontier RPG | Choose `solo` with one player or `coop` with 2–4 players. | Choose `coop` with 2–4 players and try seed 7. |
+
+### Redline ZERO
+
+Open `overdrive.axrom`, choose **Play locally** with one player and pick **Time Trial**, **Rival Race** or **Playground** with **A / D**. Press **W** to accelerate, **S** to brake, **A / D** to steer, **5** for the handbrake, **Q** for camera, **F** to recover and **R** to retry. Choose a course with **C / Z**, a car with **T** and the S24 nose setting with **G**; hold **1** to look back. Choose `battle` for two local drivers.
+
+For the Playground hairpin, press **4**, then **2**, then **F**. Hold **W** and turn right with **D** before the red stripe. Near the stripe, tap **5** and release **5** and **D** together while keeping **W** down. A little **D** tightens the slide, easing off **W** reduces the angle, and a short **A** catches the exit. Carry on past the green stripe for **SETTLED EXIT**. After a clean pass, let go and press **F** to repeat, **C** to toggle the last clean line, or **Z** to compare the last two runs. Press **2** for the sweeper or **4** to return to the grid.
 
 ### XENOHAZARD
 
-Open `xenohazard.axrom`, choose **campaign** and **Play locally**. Look for **Stages 0/3** and **Outfall**. If you see eight quick runs, tap **Z** on the list. To reproduce the route below, choose **Advanced → Match settings**, set the mode and players, then enter **seed 2** last. Extra local seats need gamepads. **F8** seats connected pads.
+Open `xenohazard.axrom`, choose **campaign** and **Play locally**. Choose **one local player** with a controller or keyboard and mouse. Look for **TRY A SECTOR DRILL** and **BROOD ALERT** and **Outfall**. If you see eight quick runs, tap **Z**. For repeatable routes choose **Advanced → Match settings**, set **campaign** and **1 player**, then enter **seed 2** last. Online co-op uses one human per Console for two to four marines.
 
-**Pick with W/S, change kit on fresh cards with C, deploy with F.** Move with **WASD**, aim with the mouse and fire with **left click** or **Space**. **Q** sprints with your weapon down. **R** reloads. Hold **F** to interact. **Z** calls the drone with fewer than four marines. Friendly fire is live.
+**Pick with W/S, change kit on fresh cards with C, toggle Brood Alert with E, preview sector drills with V, deploy with F.** Move with **WASD**, aim with the mouse and fire with **left click** or **Space**. **Q** sprints with your weapon down. **R** reloads. Hold **F** to interact. **Z** calls or orders the drone with fewer than four marines. Friendly fire is live.
 
-**One session, one report.** Allow about 15–30 minutes. If you have five minutes, try Outfall first. All three stages are unlocked.
+**One session, one report.** Allow about 10–12 minutes. If you have five minutes, play Outfall blind first. All three stages are unlocked.
 
 1. **Outfall** — In Intake on seed 2, plan 1, go north to the first balcony. Aim right across the gap, fire over the rail and step off the red mark. Try the west stairs to the violet valve. It silences perches and opens the shortcut. Follow the gold line to the feeds. Gold first gives health, blue first gives ammo. Blue crosses mark supplies.
-2. **Last Light** — Fit the battery, stay within 9 m of the crawler and hold **F** to unload. Notice when you wait or lose track of it.
-3. **Burn Through** — Shoot the marked nests, watch your ammo and race the breach clock. You can finish after a missed seal.
-4. **Optional** — Tap **Z** on the list for **01 Switchback**, then **F** at its lift for **08 Backhaul**. Compare the bypass in **06 Cold Freight** or the exits in **07 Dead Letter**.
+2. **Sector drill** — Return to Outfall's card and tap **V** twice for **Drill 2/6 · Condensers**, then **F**. Take the south fork and follow one turbine feed out; **F** at the result repeats the drill to try the other side. **X** on the drill card restores the full stage.
+3. **Last Light** — Fit the battery, stay within 9 m of the crawler and hold **F** to unload. Notice when you wait or lose track of it.
+4. **Burn Through** — Shoot the marked nests, watch your ammo and race the breach clock. You can finish after a missed seal.
+5. **Optional** — Tap **Z** on the list for **01 Switchback**, then **F** at its lift for **08 Backhaul**. Compare the bypass in **06 Cold Freight** or the exits in **07 Dead Letter**.
 
-Hold **X** for 0.6 seconds to leave. At a result, **F** continues or retries, **X** returns to the list and **C** starts over. **R** on a stage card or result replaces the layout and clears its checkpoint. Saves last only for this session.
+Hold **X** for 0.6 seconds to leave. At a result, **F** continues or retries, **X** returns to the list and **C** starts over. **R** on a stage card or result replaces the layout; press it again within two seconds to confirm a saved lift. The Console profile keeps a separate lift for each stage and crew size, plus the Field Log; drills do not write to it.
 
 **Before quitting**, tap **X** on each list you played and screenshot the **Field Log**. Tap **X** again to close it. Send one line per stage, even unfinished. Include sector, time, device, seats, any changed seed or plan, one good moment and one problem. Where did aim or the camera let you down? Which route or fight would you replay, and why?
 
