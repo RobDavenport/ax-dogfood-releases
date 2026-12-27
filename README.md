@@ -2,7 +2,7 @@
 
 ## Play the latest builds
 
-**[Windows Console 107f148ce6e8](https://github.com/nethercore-systems/nethercore-ax/releases/download/ax-playtest-107f148ce6e8/Nethercore-AX-Console-107f148ce6e8-windows-x64.zip)** · [How to play with friends](https://github.com/RobDavenport/ax-dogfood-releases/blob/main/PLAY.md#play-with-friends) · [Build edb8a186223b9296](https://github.com/RobDavenport/ax-dogfood-releases/releases/tag/ax-pack-edb8a186223b9296)
+**[Windows Console 107f148ce6e8](https://github.com/nethercore-systems/nethercore-ax/releases/download/ax-playtest-107f148ce6e8/Nethercore-AX-Console-107f148ce6e8-windows-x64.zip)** · [How to play with friends](https://github.com/RobDavenport/ax-dogfood-releases/blob/main/PLAY.md#play-with-friends) · [Build 2fcd5984a789ce69](https://github.com/RobDavenport/ax-dogfood-releases/releases/tag/ax-pack-2fcd5984a789ce69)
 
 **Joining a friend?** Download just Console. Extract the ZIP, keep `ax-console.pair` beside `ax-console.exe`, then press **Ctrl+V** in **My games** to paste a private invite from a trusted host. Check the host and game before choosing **Play once**. The host sends the game.
 
@@ -10,19 +10,19 @@
 
 | Download one game | Try this first | Controls |
 | --- | --- | --- |
-| [Bankshot Bay](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-edb8a186223b9296/bankshot-bay.axrom) | Two drivers | W/S to drive, A/D to turn, left/right arrows to aim, Space to fire. |
-| [Bellpost Run](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-edb8a186223b9296/bellpost-run.axrom) | 1–4 player race | WASD to run and steer, Space to join, jump or vote for a rematch. |
-| [Cannonade Cup](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-edb8a186223b9296/cannonade-cup.axrom) | Local play | See Controls in Console. |
-| [Fantasy Fighter](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-edb8a186223b9296/fantasy-fighter.axrom) | Keyboard training | Space, E and Q for light, medium and heavy attacks. Bind I, O and P in Controls for the alternate layout. |
-| [Kill Circuit](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-edb8a186223b9296/kill-circuit.axrom) | Solo vs. bot | WASD to move, mouse to aim, left click to fire. Click or press F8 to resume mouse look. |
-| [Night Shift](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-edb8a186223b9296/night-shift.axrom) | Solo or 2–4 co-op | WASD to walk, mouse to look, Space to interact, E for the torch, Q to drop the key, F to run, R to whistle. Expect flashing lights and sudden sounds. |
-| [Redline ZERO](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-edb8a186223b9296/overdrive.axrom) | Solo lap | W to accelerate, A/D to steer, R to reset. |
-| [Resonance](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-edb8a186223b9296/resonance.axrom) | Solo · beat-synced puzzle | Arrows or WASD move, Up or Q rotates, Space hard drops, E pauses. |
-| [Untitled Frontier RPG](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-edb8a186223b9296/untitled-frontier-rpg.axrom) | Solo or 2–4 co-op | WASD move, mouse looks, Space/E/Q/F/R/C/Z/X skills, G interacts. |
-| [Uwu Golf](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-edb8a186223b9296/uwu-golf.axrom) | Local play | See Controls in Console. |
-| [XENOHAZARD](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-edb8a186223b9296/xenohazard.axrom) | 3 stages + 8 quick runs · 1–4 players | Choose campaign. W/S selects a stage, C changes kit on fresh cards, F deploys. Mouse aims, WASD moves, left click fires, Q sprints, R reloads. Hold F to use, hold X to leave. On the list, Z swaps runs and X opens the log. |
+| [Bankshot Bay](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-2fcd5984a789ce69/bankshot-bay.axrom) | Two drivers | W/S to drive, A/D to turn, left/right arrows to aim, Space to fire. |
+| [Bellpost Run](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-2fcd5984a789ce69/bellpost-run.axrom) | 1–4 player race | WASD to run and steer, Space to join, jump or vote for a rematch. |
+| [Cannonade Cup](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-2fcd5984a789ce69/cannonade-cup.axrom) | Local play | See Controls in Console. |
+| [Fantasy Fighter](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-2fcd5984a789ce69/fantasy-fighter.axrom) | Keyboard training | Space, E and Q for light, medium and heavy attacks. Bind I, O and P in Controls for the alternate layout. |
+| [Kill Circuit](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-2fcd5984a789ce69/kill-circuit.axrom) | Solo vs. bot | WASD to move, mouse to aim, left click to fire. Click or press F8 to resume mouse look. |
+| [Night Shift](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-2fcd5984a789ce69/night-shift.axrom) | Solo or 2–4 co-op | WASD to walk, mouse to look, Space to interact, E for the torch, Q to drop the key, F to run, R to whistle. Expect flashing lights and sudden sounds. |
+| [Redline ZERO](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-2fcd5984a789ce69/overdrive.axrom) | Solo lap | W to accelerate, A/D to steer, R to reset. |
+| [Resonance](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-2fcd5984a789ce69/resonance.axrom) | Solo · beat-synced puzzle | Arrows or WASD move, Up or Q rotates, Space hard drops, E pauses. |
+| [Untitled Frontier RPG](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-2fcd5984a789ce69/untitled-frontier-rpg.axrom) | Solo or 2–4 co-op | WASD move, mouse looks, Space/E/Q/F/R/C/Z/X skills, G interacts. |
+| [Uwu Golf](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-2fcd5984a789ce69/uwu-golf.axrom) | Local play | See Controls in Console. |
+| [XENOHAZARD](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-2fcd5984a789ce69/xenohazard.axrom) | 3 stages + 8 quick runs · 1–4 players | Choose campaign. W/S selects a stage, C changes kit on fresh cards, F deploys. Mouse aims, WASD moves, left click fires, Q sprints, R reloads. Hold F to use, hold X to leave. On the list, Z swaps runs and X opens the log. |
 
-[Console + all 11 games](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-edb8a186223b9296/AX-Playtest-107f148ce6e8-edb8a186223b9296.zip) · [All games only](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-edb8a186223b9296/AX-Games-107f148ce6e8-edb8a186223b9296.zip) · [Latest release](https://github.com/RobDavenport/ax-dogfood-releases/releases/latest)
+[Console + all 11 games](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-2fcd5984a789ce69/AX-Playtest-107f148ce6e8-2fcd5984a789ce69.zip) · [All games only](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-2fcd5984a789ce69/AX-Games-107f148ce6e8-2fcd5984a789ce69.zip) · [Latest release](https://github.com/RobDavenport/ax-dogfood-releases/releases/latest)
 
 For **Fantasy Fighter** training, try `pair=1` and `dummy=5` for the reply drill. For **Kill Circuit** practice, try `duration_seconds=90`. For **Untitled Frontier RPG**, set **Seed** to `7` for the documented solo or co-op run. In **XENOHAZARD**, try `sensitivity=80` for shorter pointer travel. Enter each name and value separately under **Match settings → Game parameters → Add by name** where offered.
 
@@ -30,7 +30,7 @@ Use the same unsigned Windows x64 Console on both PCs. If you see **Invalid or u
 
 The cartridges passed startup and graphics checks on AX 107f148ce6e8 and the linked Console. An Internet invite still needs a reachable host. Keep invites private.
 
-Pack SHA-256 `f135803f266542e58082a7dddff64fb92a09aae44c427c3e12c08627d51e2cc8`
+Pack SHA-256 `5f98cbd443534f3dd52cc7de59da6ecf9d7cc0878952a6260f21fce1a07f1f59`
 
 ## About
 
