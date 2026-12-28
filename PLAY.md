@@ -19,12 +19,14 @@ An older Console may not read the new format. Verify the Console hash, download 
 | Game | Local setup | Multiplayer |
 | --- | --- | --- |
 | Bankshot Bay | Choose `battle` and **Play locally** for a duel against one bot. Use **W/S** to select Bots, Map or Seed, **A/D** to change it and **Space** to start. | Use **Change players on this PC** and connect a gamepad for each extra driver. Two or more humans can turn bots off or fill up to four tanks. Try Pier 09 with seeds `1234` and `4321`. |
+| Cannonade Cup | For a shared keyboard choose **1 player on this PC**. Press **Space** to accept the turn, then use the arrows to face and aim. Press **Space** to start power and again to fire. | Pass the keyboard at each turn or select two players to use separate devices. Press **C** between rounds to change equipment. |
 | Fantasy Fighter | Choose `training` with one player. Press **Space**, **E**, **Q** for light, medium, heavy. Add **I**, **O**, **P** in Controls to use the alternate layout. | Choose `versus` with two to four players. |
 | Kill Circuit | Choose `practice` for a bot duel. | Choose `deathmatch` for two to four players. |
 | Redline ZERO (`overdrive.axrom`) | Choose `trial` for a solo lap or `playground` for drift practice. | Choose `battle` for two drivers. |
 | Resonance | Choose `solo` with one player. | Solo only in this playtest. |
 | [XENOHAZARD](#xenohazard) | Choose `campaign` with one local player. Press **V** on a stage card for sector drills and **E** for Brood Alert. Press **Z** for eight quick runs. | One human per Console; online squads of two to four use separate Consoles. |
 | Untitled Frontier RPG | Choose `solo` with one player or `coop` with 2–4 players. | Choose `coop` with 2–4 players and try seed 7. |
+| UwU Golf! | Aim with **A/D** and choose a club with **W/S**. Tap **Left Shift** to start, set power and strike on gold. Hold **Left Shift** with **WASD** for spin. | For a two-player scramble, select two players on this PC. One uses the keyboard and one uses the mouse. Compare the landings and vote on the next shot. |
 
 ### Redline ZERO
 
