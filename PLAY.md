@@ -23,7 +23,7 @@ An older Console may not read the new format. Verify the Console hash, download 
 | Fantasy Fighter | Click **Training** or **Versus CPU**. Pick a team slot and a portrait, then click **Start Training** or **Start Match**. Press **Enter** in a fight to change teams or return to the title. | Before launch, select **Change players on this PC** and connect a pad for each extra player. Choose **Local Versus** in the game. |
 | Kill Circuit | Choose **Pumphouse** if available. Otherwise use `practice` with `duration_seconds=90`. On Arena, press **A** once from Skyfall to reach Lockhouse. Choose one Easy bot and press **F**. | Choose `deathmatch` for two to four players. |
 | Night Shift | Close the shop and get out the back. **WASD** moves, the mouse looks around, **Space** interacts and **E** switches the torch. Expect flashing lights and sudden sounds. | Choose two to four players on this PC to work together. |
-| Redline ZERO (`overdrive.axrom`) | Choose `trial` for a solo run. For Toki Skyway, tap **Z** once from the Kiri grid, then **W**. Choose `playground` for drift practice. | Choose `battle` for two drivers. |
+| Redline ZERO (`overdrive.axrom`) | Choose `trial` for a solo run. For Toki Skyway, tap **Z** once from the Kiri grid. Hold **W** through the countdown. The clock starts on GO. Choose `playground` for drift practice. | Choose `battle` for two drivers. |
 | Resonance · PULSE | Choose `solo`. On the V10 Starfall screen, tap **Down**, then **Left** three times and **Space** for Dawn Mix. Move the pair with **A/D**, turn with **Q/E** and drop with **Space**. | Solo only in this playtest. |
 | [XENOHAZARD](#xenohazard) | Choose `campaign` with one local player. Press **V** on a stage card for sector drills and **E** for Brood Alert. Press **Z** for eight quick runs. | One human per Console; online squads of two to four use separate Consoles. |
 | Untitled Frontier RPG | Choose `solo` with one player or `coop` with 2–4 players. | Choose `coop` with 2–4 players and try seed 7. |
@@ -37,14 +37,14 @@ For the Playground hairpin, press **4**, then **2**, then **F**. Hold **W** and 
 
 ### XENOHAZARD
 
-Open `xenohazard.axrom` and choose **campaign** with **one local player**. For the same opening, select **Advanced → Match settings** and enter **seed 2** last. Choose **Play locally**. Look for **KIT + ROUTE PLAN** on Outfall and leave **Brood Alert** off for the first run. If you see eight quick runs, tap **Z**. Online squads of two to four use one player per Console.
+Open `xenohazard.axrom` and choose **campaign** with **one local player**. For the same opening, select **Advanced → Match settings** and enter **seed 2** last. Choose **Play locally**. Select Outfall and leave **Brood Alert** off for the first run. If you see eight quick runs, tap **Z**. Online squads of two to four use one player per Console.
 
 **W/S** selects a stage. **C** changes kit on a fresh card, **V** previews drills and **F** deploys. Hold **Tab** to see the plan. Move with **WASD**, aim with the mouse and fire with **left click** or **Space**. **E** steadies your aim. **R** reloads. Hold **F** to interact or **C** to use your kit. With one to three players, D01 follows automatically. **Z** parks or recalls it. Friendly fire is live.
 
 **One session, one report.** Allow about 10–12 minutes. If you have five minutes, play Outfall blind first. All three stages are unlocked.
 
-1. **Outfall** — Pick your kit and try Intake. If a lift is already saved, press **V** once on the card to try Intake without replacing that save. Watch the motion sensor when you hear the first alarm.
-2. **Sector drill** — Return to Outfall's card and tap **V** twice for **Drill 2/6 · Condensers**, then **F**. Take the south fork and follow one turbine feed out; **F** at the result repeats the drill to try the other side. **X** on the drill card restores the full stage.
+1. **Outfall** — Look for **BELLMOUTH 09** on the opening card. If a lift is already saved, press **V** once to try the first drill without replacing that save. Pick your kit and press **F** to deploy.
+2. **Sector drill** — Return to Outfall's card and tap **V** twice for **Drill 2/6 · Condensers**, then **F**. Take the south fork and follow one turbine feed out. Press **F** at the result to try the other side. **X** on the drill card restores the full stage.
 3. **Last Light** — Fit the battery, stay within 9 m of the crawler and hold **F** to unload. Notice when you wait or lose track of it.
 4. **Burn Through** — Shoot the marked nests, watch your ammo and race the breach clock. You can finish after a missed seal.
 5. **Optional** — Tap **Z** on the list for **01 Switchback**, then **F** at its lift for **08 Backhaul**. Compare the bypass in **06 Cold Freight** or the exits in **07 Dead Letter**.
