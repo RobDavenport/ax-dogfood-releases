@@ -36,13 +36,13 @@ For the Playground hairpin, press **4**, then **2**, then **F**. Hold **W** and 
 
 ### XENOHAZARD
 
-Open `xenohazard.axrom`, choose **campaign** and **Play locally**. Choose **one local player** with a controller or keyboard and mouse. Look for **TRY A SECTOR DRILL** and **BROOD ALERT** and **Outfall**. If you see eight quick runs, tap **Z**. For repeatable routes choose **Advanced → Match settings**, set **campaign** and **1 player**, then enter **seed 2** last. Online co-op uses one human per Console for two to four marines.
+Open `xenohazard.axrom` and choose **campaign** with **one local player**. For the same opening, select **Advanced → Match settings** and enter **seed 2** last. Choose **Play locally**. Look for **KIT + ROUTE PLAN** on Outfall and leave **Brood Alert** off for the first run. If you see eight quick runs, tap **Z**. Online squads of two to four use one player per Console.
 
-**Pick with W/S, change kit on fresh cards with C, toggle Brood Alert with E, preview sector drills with V, deploy with F.** Move with **WASD**, aim with the mouse and fire with **left click** or **Space**. **Q** sprints with your weapon down. **R** reloads. Hold **F** to interact. **Z** calls or orders the drone with fewer than four marines. Friendly fire is live.
+**W/S** selects a stage. **C** changes kit on a fresh card, **V** previews drills and **F** deploys. Hold **Tab** to see the plan. Move with **WASD**, aim with the mouse and fire with **left click** or **Space**. **E** steadies your aim. **R** reloads. Hold **F** to interact or **C** to use your kit. With one to three players, D01 follows automatically. **Z** parks or recalls it. Friendly fire is live.
 
 **One session, one report.** Allow about 10–12 minutes. If you have five minutes, play Outfall blind first. All three stages are unlocked.
 
-1. **Outfall** — In Intake on seed 2, plan 1, go north to the first balcony. Aim right across the gap, fire over the rail and step off the red mark. Try the west stairs to the violet valve. It silences perches and opens the shortcut. Follow the gold line to the feeds. Gold first gives health, blue first gives ammo. Blue crosses mark supplies.
+1. **Outfall** — Pick your kit and try Intake. If a lift is already saved, press **V** once on the card to try Intake without replacing that save. Watch the motion sensor when you hear the first alarm.
 2. **Sector drill** — Return to Outfall's card and tap **V** twice for **Drill 2/6 · Condensers**, then **F**. Take the south fork and follow one turbine feed out; **F** at the result repeats the drill to try the other side. **X** on the drill card restores the full stage.
 3. **Last Light** — Fit the battery, stay within 9 m of the crawler and hold **F** to unload. Notice when you wait or lose track of it.
 4. **Burn Through** — Shoot the marked nests, watch your ammo and race the breach clock. You can finish after a missed seal.
