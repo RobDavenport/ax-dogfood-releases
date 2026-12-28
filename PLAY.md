@@ -20,7 +20,7 @@ An older Console may not read the new format. Verify the Console hash, download 
 | --- | --- | --- |
 | Bankshot Bay | Choose `battle` and **Play locally** for a duel against one bot. Use **W/S** to select Bots, Map or Seed, **A/D** to change it and **Space** to start. | Use **Change players on this PC** and connect a gamepad for each extra driver. Two or more humans can turn bots off or fill up to four tanks. Try Pier 09 with seeds `1234` and `4321`. |
 | Cannonade Cup | For a shared keyboard choose **1 player on this PC**. Press **Space** to accept the turn, then use the arrows to face and aim. Press **Space** to start power and again to fire. | Pass the keyboard at each turn or select two players to use separate devices. Press **C** between rounds to change equipment. |
-| Fantasy Fighter | Choose `training` with one player. Press **Space**, **E**, **Q** for light, medium, heavy. Add **I**, **O**, **P** in Controls to use the alternate layout. | Choose `versus` with two to four players. |
+| Fantasy Fighter | **Play locally** starts Training. Use **WASD** to move, **I/O/P** to attack and **K** to call your partner. Press **4** then **Z** for a CPU match. | Choose `versus` in Match settings for two to four players. |
 | Kill Circuit | Choose `practice` for a bot duel. | Choose `deathmatch` for two to four players. |
 | Redline ZERO (`overdrive.axrom`) | Choose `trial` for a solo lap or `playground` for drift practice. | Choose `battle` for two drivers. |
 | Resonance | Choose `solo` with one player. | Solo only in this playtest. |
@@ -54,9 +54,9 @@ Hold **X** for 0.6 seconds to leave. At a result, **F** continues or retries, **
 
 ### Resonance
 
-Open `resonance.axrom` and choose **Play locally** with `solo` and seed **0**. Press **Space**, left mouse or gamepad South to start a three-minute set. Move sideways with **Left/Right**, **A/D** or a stick. **Down** soft drops. **Up**, **Q** or gamepad West rotates. **E**, right mouse or gamepad East pauses.
+Open `resonance.axrom` and choose **Play locally**. Start Starfall with **Space** or gamepad South. Use **Left/Right**, **A/D** or the stick to move. Turn the pair with **Q/E** or gamepad West/East. Hold **Down** or **S** to lower it. Tap **Up**, **W**, **Space** or gamepad South to drop it immediately. **F** or gamepad North pauses.
 
-Connect four or more cells of one color and let the sweep clear them on the beat. Use **Space**, left mouse or gamepad South to hard drop in time with the click. A gold flash means you hit the beat and built your streak.
+Join four matching tiles edge to edge. The sweep turns them gold, then they burst one bar later. You can add tiles before the burst. To try a slower sweep, return to the title with **F** at results, then tap **E**, **Up**, **E**, **F** to change Quarter to Half.
 
 ### Untitled Frontier RPG
 
