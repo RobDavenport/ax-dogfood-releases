@@ -18,7 +18,7 @@ An older Console may not read the new format. Verify the Console hash, download 
 
 | Game | Local setup | Multiplayer |
 | --- | --- | --- |
-| Bankshot Bay | Two drivers minimum. Connect a gamepad for each additional local driver. | Choose `map-1-pier-09` with two drivers on separate teams. Set the seed last. Try `1234`, then `4321`. |
+| Bankshot Bay | Choose `battle` and **Play locally** for a duel against one bot. Use **W/S** to select Bots, Map or Seed, **A/D** to change it and **Space** to start. | Use **Change players on this PC** and connect a gamepad for each extra driver. Two or more humans can turn bots off or fill up to four tanks. Try Pier 09 with seeds `1234` and `4321`. |
 | Fantasy Fighter | Choose `training` with one player. Press **Space**, **E**, **Q** for light, medium, heavy. Add **I**, **O**, **P** in Controls to use the alternate layout. | Choose `versus` with two to four players. |
 | Kill Circuit | Choose `practice` for a bot duel. | Choose `deathmatch` for two to four players. |
 | Redline ZERO (`overdrive.axrom`) | Choose `trial` for a solo lap or `playground` for drift practice. | Choose `battle` for two drivers. |
