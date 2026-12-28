@@ -22,11 +22,12 @@ An older Console may not read the new format. Verify the Console hash, download 
 | Cannonade Cup | For a shared keyboard choose **1 player on this PC**. Press **Space** to accept the turn, then use the arrows to face and aim. Press **Space** to start power and again to fire. | Pass the keyboard at each turn or select two players to use separate devices. Press **C** between rounds to change equipment. |
 | Fantasy Fighter | Click **Training** or **Versus CPU**. Pick a team slot and a portrait, then click **Start Training** or **Start Match**. Press **Enter** in a fight to change teams or return to the title. | Before launch, select **Change players on this PC** and connect a pad for each extra player. Choose **Local Versus** in the game. |
 | Kill Circuit | Choose **Pumphouse** if available. Otherwise use `practice` with `duration_seconds=90`. On Arena, press **A** once from Skyfall to reach Lockhouse. Choose one Easy bot and press **F**. | Choose `deathmatch` for two to four players. |
-| Redline ZERO (`overdrive.axrom`) | Choose `trial` for a solo lap or `playground` for drift practice. | Choose `battle` for two drivers. |
-| Resonance | Choose `solo` with one player. | Solo only in this playtest. |
+| Night Shift | Close the shop and get out the back. **WASD** moves, the mouse looks around, **Space** interacts and **E** switches the torch. Expect flashing lights and sudden sounds. | Choose two to four players on this PC to work together. |
+| Redline ZERO (`overdrive.axrom`) | Choose `trial` for a solo run. For Toki Skyway, tap **Z** once from the Kiri grid, then **W**. Choose `playground` for drift practice. | Choose `battle` for two drivers. |
+| Resonance · PULSE | Choose `solo`. On the V10 Starfall screen, tap **Down**, then **Left** three times and **Space** for Dawn Mix. Move the pair with **A/D**, turn with **Q/E** and drop with **Space**. | Solo only in this playtest. |
 | [XENOHAZARD](#xenohazard) | Choose `campaign` with one local player. Press **V** on a stage card for sector drills and **E** for Brood Alert. Press **Z** for eight quick runs. | One human per Console; online squads of two to four use separate Consoles. |
 | Untitled Frontier RPG | Choose `solo` with one player or `coop` with 2–4 players. | Choose `coop` with 2–4 players and try seed 7. |
-| UwU Golf! | Aim with **A/D** and choose a club with **W/S**. Tap **Left Shift** to start, set power and strike on gold. Hold **Left Shift** with **WASD** for spin. | For a two-player scramble, select two players on this PC. One uses the keyboard and one uses the mouse. Compare the landings and vote on the next shot. |
+| UwU Golf! | Start Pirate Beach at Calico Cove. To practice solo, press **W + S** before the first swing once for Bell Cay or twice for Boom Bay. **A/D** aim and **W/S** change clubs. Tap **Left Shift** to start, set power and strike on gold. Hold it with **WASD** for spin. | For a scramble, select two players on this PC. One uses the keyboard and one uses the mouse. Vote on the next shot and confirm with Swing between holes. |
 
 ### Redline ZERO
 
