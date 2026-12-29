@@ -21,13 +21,23 @@ An older Console may not read the new format. Verify the Console hash, download 
 | Bankshot Bay | Choose `battle` and **Play locally** for a duel against one bot. Use **W/S** to select Bots, Map or Seed, **A/D** to change it and **Space** to start. | Use **Change players on this PC** and connect a gamepad for each extra driver. Two or more humans can turn bots off or fill up to four tanks. Try Pier 09 with seeds `1234` and `4321`. |
 | Cannonade Cup | Choose **1 player on this PC** for hotseat. Press **F** for solo and **E** to change rivals. Press **Space** to take a turn, aim with the arrows, then press **Space** to charge and again to fire. **C** opens gear before a round. | Press **R** at setup for 2v2 hotseat. For separate controls, choose **2 players** for a duel or **4 players** for 2v2 with Console teams. In teams, **W/S** switches the range marker. Friendly fire is on. |
 | Fantasy Fighter | Click **Training** or **Versus CPU**. Pick a team slot and a portrait, then click **Start Training** or **Start Match**. Press **Enter** in a fight to change teams or return to the title. | Before launch, select **Change players on this PC** and connect a pad for each extra player. Choose **Local Versus** in the game. |
-| Kill Circuit | Choose **Dispatch** if listed. Otherwise use `practice` with `duration_seconds=90`, move Arena one step right from Skyfall to **Low Sun** and choose five Easy bots. Press **F** to start. | Choose `deathmatch` for two to four players. |
+| [Kill Circuit](#kill-circuit) | Choose `loadout` for a Rookie duel. In `practice` on Skyfall, tap **W** once for Loadout, **D** for Six Guns and **F** to start. | Choose `deathmatch` for two to four players. |
 | Night Shift | Close the shop and get out the back. **WASD** moves, the mouse looks around, **Space** interacts and **E** switches the torch. Expect flashing lights and sudden sounds. | Choose two to four players on this PC to work together. |
 | Redline ZERO (`overdrive.axrom`) | Choose `trial` for a solo run. For Toki Skyway, tap **Z** once from the Kiri grid. Hold **W** through the countdown. The clock starts on GO. Choose `playground` for drift practice. | Choose `battle` for two drivers. |
 | Resonance · PULSE | Start solo. From Starfall, tap **Down**, then **Left** three times and **Space** for Dawn Mix. Move with **A/D**, turn with **Q/E** and drop with **Space**. | For **Duet** in **V11**, connect a gamepad and select **Change players on this PC → 2 players → Play locally**. Both players ready up with **Space** and gamepad **South**. |
 | [XENOHAZARD](#xenohazard) | Choose `campaign` with one local player. Press **V** on a stage card for sector drills and **E** for Brood Alert. Press **Z** for eight quick runs. | One human per Console; online squads of two to four use separate Consoles. |
 | Untitled Frontier RPG | Choose `solo` and set **Seed** to **7**. Try Bran with Guard Wraps on Frostmere Shelf, Short. | Choose **Play with friends** for `coop` with two to four players, one per Console. |
 | UwU Golf! | Start Pirate Beach at Calico Cove. To practice solo, press **W + S** before the first swing once for Puffjaw Cay or twice for Boom Bay. **A/D** aim and **W/S** change clubs. Tap **Left Shift** to start, set power and strike on gold. Hold it with **WASD** for spin. | For a scramble, select two players on this PC. One uses the keyboard and one uses the mouse. Vote on the next shot and confirm with Swing between holes. |
+
+### Kill Circuit
+
+Ordinary matches start with the Rivet Gun alone. In **Six Guns**, select weapons with **1–6** or cycle through them. Press **Q** or gamepad **West** to switch back. Fire with **left click / RT** and use alternate fire with **right click / LT**.
+
+**Backpressure** · Select **3** for Warhead. Fire a rocket at your feet to jump at a cost of up to 22 hull. In flight, draw **2** for Deadbolt and hold alternate fire to hang in place. Aim, fire, then release to resume your flight. Warhead’s alternate fire pushes opponents away.
+
+Hold alternate fire with **6** for Welder to hook a surface and swing. Tap alternate fire with **1** for Rivet Gun melee, **4** for a Scrapnel rush or **5** to drop a Frag Drum mine and skid.
+
+For **Low Sun**, choose **Dispatch** if listed. Otherwise use `practice` with `duration_seconds=90`, move Arena one step right from Skyfall and choose five Easy bots. Press **F** to start.
 
 ### Redline ZERO
 
