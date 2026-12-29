@@ -27,7 +27,7 @@ An older Console may not read the new format. Verify the Console hash, download 
 | Resonance · PULSE | Start solo. From Starfall, tap **Down**, then **Left** three times and **Space** for Dawn Mix. Move with **A/D**, turn with **Q/E** and drop with **Space**. | For **Duet** in **V11**, connect a gamepad and select **Change players on this PC → 2 players → Play locally**. Both players ready up with **Space** and gamepad **South**. |
 | [XENOHAZARD](#xenohazard) | Choose `campaign` with one local player. Press **V** on a stage card for sector drills and **E** for Brood Alert. Press **Z** for eight quick runs. | One human per Console; online squads of two to four use separate Consoles. |
 | Untitled Frontier RPG | Choose `solo` and set **Seed** to **7**. Try Bran with Guard Wraps on Frostmere Shelf, Short. | Choose **Play with friends** for `coop` with two to four players, one per Console. |
-| UwU Golf! | Start Pirate Beach at Calico Cove. To practice solo, press **W + S** before the first swing once for Puffjaw Cay or twice for Boom Bay. **A/D** aim and **W/S** change clubs. Tap **Left Shift** to start, set power and strike on gold. Hold it with **WASD** for spin. | For a scramble, select two players on this PC. One uses the keyboard and one uses the mouse. Vote on the next shot and confirm with Swing between holes. |
+| [UwU Golf!](#uwu-golf) | Start all six holes at Calico Cove. To jump to **Ball Haul** (4–6), have P1 press **W + S** before anyone swings, release both keys and tap **Left Shift**. | For a scramble, select two players on this PC. One uses the keyboard and one uses the mouse. Vote on the next shot and confirm with Swing between holes. |
 
 ### Kill Circuit
 
@@ -78,6 +78,16 @@ Open `untitled-frontier-rpg.axrom`. For the Brawler run, choose **Play locally**
 Move with **WASD** and hold the **right mouse button** to look. Click a target or press **T** to cycle enemies. Use **1–8** for unlocked skills, **H** then a number to inspect, **G** to interact and **E** to close a panel.
 
 Press **G** at a Save Obelisk or Trailhead Beacon to save before leaving. For co-op, use **Play with friends** with one player per Console. Use test profiles with trusted players. A party save can replace everyone’s checkpoint, so agree before saving.
+
+### UwU Golf!
+
+**Pirate Beach** is six holes, par 24. Swing at Calico Cove to play all six. Before the first swing, P1 can press **W + S** together and release to open the chart. Use **A/D** to choose an outing and **Left Shift** to confirm.
+
+- **Ball Haul (4–6)** is highlighted first. Tap **Left Shift** for Crab Wash, Pearl Fold and Yarn Wharf.
+- **Cove Run (1–3)** starts with **A**, then **Left Shift** for Calico Cove, Puffjaw Cay and Boom Bay.
+- For solo practice, use **W/S** on the chart to choose a tee, then **Left Shift** to play. After a solo shot, press **W + S** with Swing released to retry in practice.
+
+On the course, **A/D** aim and **W/S** change clubs. Tap **Left Shift** to start, set power and strike on gold. Hold Swing with **WASD** to set spin.
 
 ### Optional presets
 
