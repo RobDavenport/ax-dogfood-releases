@@ -26,8 +26,8 @@ An older Console may not read the new format. Verify the Console hash, download 
 | Redline ZERO (`overdrive.axrom`) | Choose `trial` for a solo run. For Toki Skyway, tap **Z** once from the Kiri grid. Hold **W** through the countdown. The clock starts on GO. Choose `playground` for drift practice. | Choose `battle` for two drivers. |
 | Resonance · PULSE | Choose `solo`. On the V10 Starfall screen, tap **Down**, then **Left** three times and **Space** for Dawn Mix. Move the pair with **A/D**, turn with **Q/E** and drop with **Space**. | Solo only in this playtest. |
 | [XENOHAZARD](#xenohazard) | Choose `campaign` with one local player. Press **V** on a stage card for sector drills and **E** for Brood Alert. Press **Z** for eight quick runs. | One human per Console; online squads of two to four use separate Consoles. |
-| Untitled Frontier RPG | Choose `solo` with one player or `coop` with 2–4 players. | Choose `coop` with 2–4 players and try seed 7. |
-| UwU Golf! | Start Pirate Beach at Calico Cove. To practice solo, press **W + S** before the first swing once for Bell Cay or twice for Boom Bay. **A/D** aim and **W/S** change clubs. Tap **Left Shift** to start, set power and strike on gold. Hold it with **WASD** for spin. | For a scramble, select two players on this PC. One uses the keyboard and one uses the mouse. Vote on the next shot and confirm with Swing between holes. |
+| Untitled Frontier RPG | Choose `solo` and set **Seed** to **7**. Try Bran with Guard Wraps on Frostmere Shelf, Short. | Choose **Play with friends** for `coop` with two to four players, one per Console. |
+| UwU Golf! | Start Pirate Beach at Calico Cove. To practice solo, press **W + S** before the first swing once for Puffjaw Cay or twice for Boom Bay. **A/D** aim and **W/S** change clubs. Tap **Left Shift** to start, set power and strike on gold. Hold it with **WASD** for spin. | For a scramble, select two players on this PC. One uses the keyboard and one uses the mouse. Vote on the next shot and confirm with Swing between holes. |
 
 ### Redline ZERO
 
@@ -61,7 +61,11 @@ Join four matching tiles edge to edge. The sweep turns them gold, then they burs
 
 ### Untitled Frontier RPG
 
-Open `untitled-frontier-rpg.axrom`. Choose `solo` with one player or `coop` with 2–4 players. Set **Match settings → Seed** to **7** for the documented Frostmere Shelf run. Move with **WASD**, look with the mouse or arrow keys, use skills 1–8 with **Space, E, Q, F, R, C, Z, X**, cycle targets with **T**, interact with **G**, and swap weapon or close a menu with **1**. Press **2** for the controls and icon legend. Local P2–P4 need gamepads. Saves last only within the current session.
+Open `untitled-frontier-rpg.axrom`. For the Brawler run, choose **Play locally**, set **Match settings → Seed** to **7** and start with Bran on an empty profile. Choose **Frostmere Shelf** and **Short** at the Board. Guard Wraps give a new Bran **Brace & Bash** in slot **1**. Existing heroes keep their saved bars.
+
+Move with **WASD** and hold the **right mouse button** to look. Click a target or press **T** to cycle enemies. Use **1–8** for unlocked skills, **H** then a number to inspect, **G** to interact and **E** to close a panel.
+
+Press **G** at a Save Obelisk or Trailhead Beacon to save before leaving. For co-op, use **Play with friends** with one player per Console. Use test profiles with trusted players. A party save can replace everyone’s checkpoint, so agree before saving.
 
 ### Optional presets
 
