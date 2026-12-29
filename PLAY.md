@@ -20,11 +20,12 @@ An older Console may not read the new format. Verify the Console hash, download 
 | --- | --- | --- |
 | [Bankshot Bay](#bankshot-bay) | Choose `battle` and **Play locally** for a duel against one Normal bot. Pick **Easy**, **Normal** or **Hard** under Skill. Press and release **Space / South** to start. | For 2–4 humans, choose **Change players on this PC** and connect a gamepad for each extra driver. Bots are off by default. P1 can add bots for up to four tanks. |
 | [Cannonade Cup](#cannonade-cup) | Choose **1 player on this PC** for hotseat. Press **F** for solo and **E** to change rivals. Press **Space** for Long Beach or **D** once for Ferry Works. **C** opens gear before a round. | Press **R** at setup for 2v2 hotseat. For separate controls, choose **2 players** for a duel or **4 players** for 2v2 with Console teams. In teams, **W/S** switches the range marker. Friendly fire is on. |
-| Fantasy Fighter | Click **Training** or **Versus CPU**. Pick a team slot and a portrait, then click **Start Training** or **Start Match**. Press **Enter** in a fight to change teams or return to the title. | Before launch, select **Change players on this PC** and connect a pad for each extra player. Choose **Local Versus** in the game. |
+| [Fantasy Fighter](#fantasy-fighter) | Press **Enter** twice for Training, then **Enter → Right → Enter** for Malik Lab. Or click **Training** or **Versus CPU**, choose a team slot and portrait and click **Start Training** or **Start Match**. | Before launch, select **Change players on this PC** and connect a pad for each extra player. Choose **Local Versus** in the game. |
 | [Kill Circuit](#kill-circuit) | Choose `loadout` for Eight Guns against one Rookie on Skyfall. In `practice` on Skyfall, tap **W** for Loadout, **D** for Eight Guns and **F** to start. On a pad use **Up**, **Right**, **North**. | Choose `deathmatch` for two to four players. |
 | Night Shift | Close the shop and get out the back. **WASD** moves, the mouse looks around, **Space** interacts and **E** switches the torch. Expect flashing lights and sudden sounds. | Choose two to four players on this PC to work together. |
 | Redline ZERO (`overdrive.axrom`) | Choose `trial` for a solo run. For Toki Skyway, tap **Z** once from the Kiri grid. Hold **W** through the countdown. The clock starts on GO. Choose `playground` for drift practice. | Choose `battle` for two drivers. |
-| [Resonance · PULSE](#resonance) | Start **Starfall** with **Space / South**. Press **Down** for a six-song Random Mix or **Up** for Single Song. **Left/Right** browses the list. | Connect a gamepad and select **Change players on this PC → 2 players → Play locally** for **Duet**. P1 taps **Q / West** for **Versus**. Ready up with **Space** and gamepad **South**. |
+| [Resonance](#resonance) | Start **Starfall** with **Space / South**. Press **Down** for a six-song Random Mix or **Up** for Single Song. **Left/Right** browses the list. | Connect a gamepad and select **Change players on this PC → 2 players → Play locally** for **Duet**. P1 taps **Q / West** for **Versus**. Ready up with **Space** and gamepad **South**. |
+| [Sky Rangers](#sky-rangers) | Choose **Play locally** at **1920×1080**. Press **Space / South** to enter the crew screen, choose a pilot with **A/D** or the stick, then press again to ready. | For 2–4 pilots, choose **Change players on this PC** first. Include a **Medic**. Duplicate pilots are fine. Everyone readies on their own device. |
 | [XENOHAZARD](#xenohazard) | Choose `campaign` with one local player. Press **V** on a stage card for sector drills and **E** for Brood Alert. Press **Z** for eight quick runs. | One human per Console; online squads of two to four use separate Consoles. |
 | [Untitled Frontier RPG](#untitled-frontier-rpg) | Choose `solo` with seed **7**. Take Bran to Frostmere Shelf and try a different build before the Keeper. | Choose **Play with friends** for `coop` with two to four players, one per Console. |
 | [UwU Golf!](#uwu-golf) | Start all six holes at Calico Cove. To jump to **Ball Haul** (4–6), have P1 press **W + S** before anyone swings, release both keys and tap **Left Shift**. | For a scramble, select two players on this PC. One uses the keyboard and one uses the mouse. Vote on the next shot and confirm with Swing between holes. |
@@ -42,6 +43,15 @@ At the results screen P1 can choose **Mine** before voting to change the setup. 
 The opening pilot can preview coasts with **A/D** and change the plan with **W/S** outside Long Beach. On a pad, flick the left stick across or up and down, then let it center. Press **Space** to take a turn. Drive with **A/D**, aim with the arrows, press **Space** to charge and press it again to fire.
 
 To cut a support at **Ferry Works**, tap **D** once at setup. Keep the Puffer at **21°** and leave the brake on. Press **Space** to aim, **Space** to charge and **Space** at the white **Jack** mark. Watch where the rival lands when the deck gives way.
+
+### Fantasy Fighter
+
+In **Malik Lab**, start close to Ethan with full meter and automatic assist refill. Press **G** to reset. Try the same opening two ways.
+
+- **Stay grounded.** Tap **I → O → P**. Ethan stays upright. Press the **semicolon key** on contact to pull him back with Wind Hook.
+- **Launch.** Press **S + P**, release **S**, press **W + O** on the hit and tap the **semicolon key** when the jumping punch lands. For a super jump, tap **S**, then **W** quickly.
+
+Press **K** to call your partner. The team shares a five-hit limit, including assists. Pause with **Enter**. Click **Meter**, **Assists**, **Life** or **Dummy**. The shortcuts for unlimited meter, assist refill and life are **L**, the **semicolon key** and **K**. Press **O** to resume. Choose **Beat the Wave** to play Ethan against Malik.
 
 ### Kill Circuit
 
@@ -94,6 +104,18 @@ Join four matching tiles edge to edge. The first full sweep outlines the group. 
 **Two players** share the music and each get a board. After selecting two players in Console, P1 chooses the music and taps **Q / West** to switch between **Duet** and **Versus**. Press **Space** on the keyboard and **South** on the pad to ready both players. Either player can pause both boards with **F** or **North**.
 
 In **Duet**, burst together or on consecutive beats to build a shared chain. In **Versus**, outscore your rival in each four-beat bar. Fill your well and your rival gets two bars. You return on the next downbeat. The most bars wins, with total points breaking ties. Ready up for a fresh set to redraw Random. To repeat the music and pairs, P1 taps **Q / West** before readying up.
+
+### Sky Rangers
+
+Escort the express to the coast and break Gantry Maw’s claws. This first prototype works best at **1920×1080**. Use integer scaling. At fractional sizes the hit marker can drift away from the aircraft. If the group bunches up over the train, spread out to see your pilot label.
+
+**WASD / left stick** steers. On the cabinet, **A** means **Space / South** and **B** means **E / East**. Hold A to fire. Dodge red diamonds with every pilot.
+
+- **Tug** — Hold B to catch cyan shots and cut a lane for a friend. With salvage, hold both buttons for a purge.
+- **Racer** — Hold B to charge your lance. Release it when the target lines up.
+- **Medic** — Hold B near allies to heal them and help downed pilots recover. Watch for the raid pulse warning.
+
+At results, press A to fly again or B to change crew. Any pilot can fly solo.
 
 ### Untitled Frontier RPG
 
