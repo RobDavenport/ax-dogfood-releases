@@ -21,7 +21,7 @@ An older Console may not read the new format. Verify the Console hash, download 
 | Bankshot Bay | Choose `battle` and **Play locally** for a duel against one bot. Use **W/S** to select Bots, Map or Seed, **A/D** to change it and **Space** to start. | Use **Change players on this PC** and connect a gamepad for each extra driver. Two or more humans can turn bots off or fill up to four tanks. Try Pier 09 with seeds `1234` and `4321`. |
 | Cannonade Cup | Choose **1 player on this PC** for hotseat. Press **F** for solo and **E** to change rivals. Press **Space** to take a turn, aim with the arrows, then press **Space** to charge and again to fire. **C** opens gear before a round. | Press **R** at setup for 2v2 hotseat. For separate controls, choose **2 players** for a duel or **4 players** for 2v2 with Console teams. In teams, **W/S** switches the range marker. Friendly fire is on. |
 | Fantasy Fighter | Click **Training** or **Versus CPU**. Pick a team slot and a portrait, then click **Start Training** or **Start Match**. Press **Enter** in a fight to change teams or return to the title. | Before launch, select **Change players on this PC** and connect a pad for each extra player. Choose **Local Versus** in the game. |
-| [Kill Circuit](#kill-circuit) | Choose `loadout` for a Rookie duel. In `practice` on Skyfall, tap **W** once for Loadout, **D** for Six Guns and **F** to start. | Choose `deathmatch` for two to four players. |
+| [Kill Circuit](#kill-circuit) | Choose `loadout` for a Rookie duel. In `practice` on Skyfall, tap **W** for Loadout, **D** for Seven Guns and **F** to start. On a pad use **Up**, **Right**, **North**. | Choose `deathmatch` for two to four players. |
 | Night Shift | Close the shop and get out the back. **WASD** moves, the mouse looks around, **Space** interacts and **E** switches the torch. Expect flashing lights and sudden sounds. | Choose two to four players on this PC to work together. |
 | Redline ZERO (`overdrive.axrom`) | Choose `trial` for a solo run. For Toki Skyway, tap **Z** once from the Kiri grid. Hold **W** through the countdown. The clock starts on GO. Choose `playground` for drift practice. | Choose `battle` for two drivers. |
 | Resonance · PULSE | Start solo. From Starfall, tap **Down**, then **Left** three times and **Space** for Dawn Mix. Move with **A/D**, turn with **Q/E** and drop with **Space**. | For **Duet** in **V11**, connect a gamepad and select **Change players on this PC → 2 players → Play locally**. Both players ready up with **Space** and gamepad **South**. |
@@ -31,7 +31,9 @@ An older Console may not read the new format. Verify the Console hash, download 
 
 ### Kill Circuit
 
-Ordinary matches start with the Rivet Gun alone. In **Six Guns**, select weapons with **1–6** or cycle through them. Press **Q** or gamepad **West** to switch back. Fire with **left click / RT** and use alternate fire with **right click / LT**.
+Ordinary matches start with the Rivet Gun alone. In **Seven Guns**, select weapons with **1–7** or cycle through them. Press **Q** or gamepad **West** to switch back. Fire with **left click / RT** and use alternate fire with **right click / LT**.
+
+**Jet Mill** · Press **7** or tap **D-pad left** once from the Rivet Gun. Lead a crossing pilot with your shots. Hold alternate fire to accelerate away from your aim while shooting. Aim down to climb, release, draw **2** for Deadbolt and hold alternate fire again to stop in midair. Release to coast. At Skyfall’s turbine starts, Jet Mill is on the left and Warhead on the right.
 
 **Backpressure** · Select **3** for Warhead. Fire a rocket at your feet to jump at a cost of up to 22 hull. In flight, draw **2** for Deadbolt and hold alternate fire to hang in place. Aim, fire, then release to resume your flight. Warhead’s alternate fire pushes opponents away.
 
