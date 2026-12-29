@@ -2,7 +2,7 @@
 
 [Pick a game or download Windows Console](README.md#play-the-latest-builds)
 
-Use **the same Windows x64 Console** on both PCs. This is an unsigned playtest build for people you trust. Get the Console ZIP from the download page and extract it to a new folder. Keep `ax-console.pair` beside `ax-console.exe`. To check your copy, compare the SHA-256 from `ax-console.exe --version` with the one on that page.
+Use **the same Windows x64 Console** on both PCs. This is an unsigned playtest build for people you trust. Get the Console ZIP from the download page and extract it to a new folder. To check your copy, compare the SHA-256 from `ax-console.exe --version` with the one on that page.
 
 **Joining a friend?** Console is enough. Skip to [Play with friends](#play-with-friends). The host sends you the game.
 
