@@ -21,19 +21,21 @@ An older Console may not read the new format. Verify the Console hash, download 
 | Bankshot Bay | Choose `battle` and **Play locally** for a duel against one bot. Use **W/S** to select Bots, Map or Seed, **A/D** to change it and **Space** to start. | Use **Change players on this PC** and connect a gamepad for each extra driver. Two or more humans can turn bots off or fill up to four tanks. Try Pier 09 with seeds `1234` and `4321`. |
 | Cannonade Cup | Choose **1 player on this PC** for hotseat. Press **F** for solo and **E** to change rivals. Press **Space** to take a turn, aim with the arrows, then press **Space** to charge and again to fire. **C** opens gear before a round. | Press **R** at setup for 2v2 hotseat. For separate controls, choose **2 players** for a duel or **4 players** for 2v2 with Console teams. In teams, **W/S** switches the range marker. Friendly fire is on. |
 | Fantasy Fighter | Click **Training** or **Versus CPU**. Pick a team slot and a portrait, then click **Start Training** or **Start Match**. Press **Enter** in a fight to change teams or return to the title. | Before launch, select **Change players on this PC** and connect a pad for each extra player. Choose **Local Versus** in the game. |
-| [Kill Circuit](#kill-circuit) | Choose `loadout` for a Rookie duel. In `practice` on Skyfall, tap **W** for Loadout, **D** for Seven Guns and **F** to start. On a pad use **Up**, **Right**, **North**. | Choose `deathmatch` for two to four players. |
+| [Kill Circuit](#kill-circuit) | Choose `loadout` for Eight Guns against one Rookie on Skyfall. In `practice` on Skyfall, tap **W** for Loadout, **D** for Eight Guns and **F** to start. On a pad use **Up**, **Right**, **North**. | Choose `deathmatch` for two to four players. |
 | Night Shift | Close the shop and get out the back. **WASD** moves, the mouse looks around, **Space** interacts and **E** switches the torch. Expect flashing lights and sudden sounds. | Choose two to four players on this PC to work together. |
 | Redline ZERO (`overdrive.axrom`) | Choose `trial` for a solo run. For Toki Skyway, tap **Z** once from the Kiri grid. Hold **W** through the countdown. The clock starts on GO. Choose `playground` for drift practice. | Choose `battle` for two drivers. |
-| Resonance · PULSE | Start solo. From Starfall, tap **Down**, then **Left** three times and **Space** for Dawn Mix. Move with **A/D**, turn with **Q/E** and drop with **Space**. | For **Duet** in **V11**, connect a gamepad and select **Change players on this PC → 2 players → Play locally**. Both players ready up with **Space** and gamepad **South**. |
+| Resonance · PULSE | Start solo. From Starfall, tap **Down**, then **Left** three times and **Space** for Dawn Mix. Move with **A/D**, turn with **Q/E** and drop with **Space**. | Connect a gamepad and select **Change players on this PC → 2 players → Play locally** for **Duet**. In **V12** P1 can tap **Q** or **West** for **Versus**. Ready up with **Space** and gamepad **South**. |
 | [XENOHAZARD](#xenohazard) | Choose `campaign` with one local player. Press **V** on a stage card for sector drills and **E** for Brood Alert. Press **Z** for eight quick runs. | One human per Console; online squads of two to four use separate Consoles. |
 | Untitled Frontier RPG | Choose `solo` and set **Seed** to **7**. Try Bran with Guard Wraps on Frostmere Shelf, Short. | Choose **Play with friends** for `coop` with two to four players, one per Console. |
 | [UwU Golf!](#uwu-golf) | Start all six holes at Calico Cove. To jump to **Ball Haul** (4–6), have P1 press **W + S** before anyone swings, release both keys and tap **Left Shift**. | For a scramble, select two players on this PC. One uses the keyboard and one uses the mouse. Vote on the next shot and confirm with Swing between holes. |
 
 ### Kill Circuit
 
-Ordinary matches start with the Rivet Gun alone. In **Seven Guns**, select weapons with **1–7** or cycle through them. Press **Q** or gamepad **West** to switch back. Fire with **left click / RT** and use alternate fire with **right click / LT**.
+Ordinary matches start with the Rivet Gun alone. In **Eight Guns**, select weapons with **1–8** or cycle through them. Press **Q** or gamepad **West** to return to the last loaded gun. Fire with **left click / RT** and use alternate fire with **right click / LT**.
 
-**Jet Mill** · Press **7** or tap **D-pad left** once from the Rivet Gun. Lead a crossing pilot with your shots. Hold alternate fire to accelerate away from your aim while shooting. Aim down to climb, release, draw **2** for Deadbolt and hold alternate fire again to stop in midair. Release to coast. At Skyfall’s turbine starts, Jet Mill is on the left and Warhead on the right.
+**Shunt** · Press **8** or tap **D-pad left** once from the Rivet Gun. Aim level down the bridge and tap **right click / LT** to launch a lime orb. Tap again to warp with your speed and facing intact. A blocked or occupied landing prevents the warp. Alternatively, shoot your moving ring with **left click / RT** to detonate it. The blast can hurt you too. Defending pilots can strafe away, take cover or guard the landing.
+
+**Jet Mill** · Press **7** or tap **D-pad left** twice from the Rivet Gun. Lead a crossing pilot with your shots. Hold alternate fire to accelerate away from your aim while shooting. Aim down to climb, release, draw **2** for Deadbolt and hold alternate fire again to stop in midair. Release to coast.
 
 **Backpressure** · Select **3** for Warhead. Fire a rocket at your feet to jump at a cost of up to 22 hull. In flight, draw **2** for Deadbolt and hold alternate fire to hang in place. Aim, fire, then release to resume your flight. Warhead’s alternate fire pushes opponents away.
 
@@ -73,7 +75,9 @@ Open `resonance.axrom` and choose **Play locally**. Start Starfall with **Space*
 
 Join four matching tiles edge to edge. The sweep turns them gold, then they burst one bar later. You can add tiles before the burst. To try a slower sweep, return to the title with **F** at results, then tap **E**, **Up**, **E**, **F** to change Quarter to Half.
 
-**Duet (V11)** uses one song and two boards. Connect a gamepad, select **Change players on this PC**, choose **2 players**, then **Play locally**. Player one picks a song with **Left/Right**. Press **Space** on the keyboard and **South** on the pad to ready both players. Burst together or on consecutive beats to build one shared chain. Either player can pause both boards with **F** or **North**.
+**Two players** share a song and each get a board. Connect a gamepad, select **Change players on this PC**, choose **2 players**, then **Play locally**. The title starts on **Duet**. In **V12**, player one can tap **Q** or **West** to switch to **Versus**. Pick a song with **Left/Right**. Press **Space** on the keyboard and **South** on the pad to ready both players. Either player can pause both boards with **F** or **North**.
+
+In **Duet**, burst together or on consecutive beats to build a shared chain. In **Versus**, outscore your rival in each four-beat bar. Fill your well and your rival gets two bars. You return on the next downbeat. The most bars wins, with total points breaking ties. Ready up together for a rematch. To replay the same pairs, player one taps **Q** or **West** before readying up.
 
 ### Untitled Frontier RPG
 
