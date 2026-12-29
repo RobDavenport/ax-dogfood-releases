@@ -18,30 +18,44 @@ An older Console may not read the new format. Verify the Console hash, download 
 
 | Game | Local setup | Multiplayer |
 | --- | --- | --- |
-| Bankshot Bay | Choose `battle` and **Play locally** for a duel against one bot. Use **W/S** to select Bots, Map or Seed, **A/D** to change it and **Space** to start. | Use **Change players on this PC** and connect a gamepad for each extra driver. Two or more humans can turn bots off or fill up to four tanks. Try Pier 09 with seeds `1234` and `4321`. |
-| Cannonade Cup | Choose **1 player on this PC** for hotseat. Press **F** for solo and **E** to change rivals. Press **Space** to take a turn, aim with the arrows, then press **Space** to charge and again to fire. **C** opens gear before a round. | Press **R** at setup for 2v2 hotseat. For separate controls, choose **2 players** for a duel or **4 players** for 2v2 with Console teams. In teams, **W/S** switches the range marker. Friendly fire is on. |
+| [Bankshot Bay](#bankshot-bay) | Choose `battle` and **Play locally** for a duel against one Normal bot. Pick **Easy**, **Normal** or **Hard** under Skill. Press and release **Space / South** to start. | For 2–4 humans, choose **Change players on this PC** and connect a gamepad for each extra driver. Bots are off by default. P1 can add bots for up to four tanks. |
+| [Cannonade Cup](#cannonade-cup) | Choose **1 player on this PC** for hotseat. Press **F** for solo and **E** to change rivals. Press **Space** for Long Beach or **D** once for Ferry Works. **C** opens gear before a round. | Press **R** at setup for 2v2 hotseat. For separate controls, choose **2 players** for a duel or **4 players** for 2v2 with Console teams. In teams, **W/S** switches the range marker. Friendly fire is on. |
 | Fantasy Fighter | Click **Training** or **Versus CPU**. Pick a team slot and a portrait, then click **Start Training** or **Start Match**. Press **Enter** in a fight to change teams or return to the title. | Before launch, select **Change players on this PC** and connect a pad for each extra player. Choose **Local Versus** in the game. |
 | [Kill Circuit](#kill-circuit) | Choose `loadout` for Eight Guns against one Rookie on Skyfall. In `practice` on Skyfall, tap **W** for Loadout, **D** for Eight Guns and **F** to start. On a pad use **Up**, **Right**, **North**. | Choose `deathmatch` for two to four players. |
 | Night Shift | Close the shop and get out the back. **WASD** moves, the mouse looks around, **Space** interacts and **E** switches the torch. Expect flashing lights and sudden sounds. | Choose two to four players on this PC to work together. |
 | Redline ZERO (`overdrive.axrom`) | Choose `trial` for a solo run. For Toki Skyway, tap **Z** once from the Kiri grid. Hold **W** through the countdown. The clock starts on GO. Choose `playground` for drift practice. | Choose `battle` for two drivers. |
-| Resonance · PULSE | Start solo. From Starfall, tap **Down**, then **Left** three times and **Space** for Dawn Mix. Move with **A/D**, turn with **Q/E** and drop with **Space**. | Connect a gamepad and select **Change players on this PC → 2 players → Play locally** for **Duet**. In **V12** P1 can tap **Q** or **West** for **Versus**. Ready up with **Space** and gamepad **South**. |
+| [Resonance · PULSE](#resonance) | Start **Starfall** with **Space / South**. Press **Down** for a six-song Random Mix or **Up** for Single Song. **Left/Right** browses the list. | Connect a gamepad and select **Change players on this PC → 2 players → Play locally** for **Duet**. P1 taps **Q / West** for **Versus**. Ready up with **Space** and gamepad **South**. |
 | [XENOHAZARD](#xenohazard) | Choose `campaign` with one local player. Press **V** on a stage card for sector drills and **E** for Brood Alert. Press **Z** for eight quick runs. | One human per Console; online squads of two to four use separate Consoles. |
-| Untitled Frontier RPG | Choose `solo` and set **Seed** to **7**. Try Bran with Guard Wraps on Frostmere Shelf, Short. | Choose **Play with friends** for `coop` with two to four players, one per Console. |
+| [Untitled Frontier RPG](#untitled-frontier-rpg) | Choose `solo` with seed **7**. Take Bran to Frostmere Shelf and try a different build before the Keeper. | Choose **Play with friends** for `coop` with two to four players, one per Console. |
 | [UwU Golf!](#uwu-golf) | Start all six holes at Calico Cove. To jump to **Ball Haul** (4–6), have P1 press **W + S** before anyone swings, release both keys and tap **Left Shift**. | For a scramble, select two players on this PC. One uses the keyboard and one uses the mouse. Vote on the next shot and confirm with Swing between holes. |
+
+### Bankshot Bay
+
+P1 uses **W/S** to select Bots, Skill, Map or Seed and **A/D** to change it. A gamepad’s left stick works too. Skill is skipped when bots are off. Press **E / East** to swap seeds `1234` and `4321`. Drive with **W/S**, steer with **A/D**, aim with the **left/right arrows** and fire with **Space**.
+
+On **Pier 09**, bank around customs. Cross the high center on **Outer Tide**, take the open lane on **Crosswind** or blow the red barrel for a shortcut on **Dry Dock**.
+
+At the results screen P1 can choose **Mine** before voting to change the setup. Numbered maps and `bay-tour` start directly with the assigned human players only.
+
+### Cannonade Cup
+
+The opening pilot can preview coasts with **A/D** and change the plan with **W/S** outside Long Beach. On a pad, flick the left stick across or up and down, then let it center. Press **Space** to take a turn. Drive with **A/D**, aim with the arrows, press **Space** to charge and press it again to fire.
+
+To cut a support at **Ferry Works**, tap **D** once at setup. Keep the Puffer at **21°** and leave the brake on. Press **Space** to aim, **Space** to charge and **Space** at the white **Jack** mark. Watch where the rival lands when the deck gives way.
 
 ### Kill Circuit
 
 Ordinary matches start with the Rivet Gun alone. In **Eight Guns**, select weapons with **1–8** or cycle through them. Press **Q** or gamepad **West** to return to the last loaded gun. Fire with **left click / RT** and use alternate fire with **right click / LT**.
 
-**Shunt** · Press **8** or tap **D-pad left** once from the Rivet Gun. Aim level down the bridge and tap **right click / LT** to launch a lime orb. Tap again to warp with your speed and facing intact. A blocked or occupied landing prevents the warp. Alternatively, shoot your moving ring with **left click / RT** to detonate it. The blast can hurt you too. Defending pilots can strafe away, take cover or guard the landing.
+**7 Ramjet** · Press **7** or tap **D-pad left** twice from Rivet Gun. Hold **right click / LT** to pull toward the crosshair. Aim up to climb, down to dive or against your travel to brake. Lead a crossing pilot with **left click / RT** while you fly. Release to coast. Compare this with a single rush on **4 Scrapnel**.
 
-**Jet Mill** · Press **7** or tap **D-pad left** twice from the Rivet Gun. Lead a crossing pilot with your shots. Hold alternate fire to accelerate away from your aim while shooting. Aim down to climb, release, draw **2** for Deadbolt and hold alternate fire again to stop in midair. Release to coast.
+**8 Switchgear** · Press **8** or tap **D-pad left** once from Rivet Gun. Tap **right click / LT** to send a lime ring. Switch to **7**, thrust across the lane and release. Press **Q / West** to return to Switchgear. Before the ring expires in two seconds, tap **right click / LT** again to warp with your speed and facing intact. A blocked or occupied landing prevents the warp. You can also shoot your ring with **left click / RT** for a blast that can hurt you too.
 
 **Backpressure** · Select **3** for Warhead. Fire a rocket at your feet to jump at a cost of up to 22 hull. In flight, draw **2** for Deadbolt and hold alternate fire to hang in place. Aim, fire, then release to resume your flight. Warhead’s alternate fire pushes opponents away.
 
 Hold alternate fire with **6** for Welder to hook a surface and swing. Tap alternate fire with **1** for Rivet Gun melee, **4** for a Scrapnel rush or **5** to drop a Frag Drum mine and skid.
 
-For **Low Sun**, choose **Dispatch** if listed. Otherwise use `practice` with `duration_seconds=90`, move Arena one step right from Skyfall and choose five Easy bots. Press **F** to start.
+For **Low Sun**, choose **Dispatch** if listed. Otherwise use `practice` with `duration_seconds=90`, move Arena one step right from Skyfall and choose five Easy bots. Press **F / North** to start. Race the conveyor at Car 26 and look up through the roof slot with the Welder.
 
 ### Redline ZERO
 
@@ -71,19 +85,28 @@ Hold **X** for 0.6 seconds to leave. At a result, **F** continues or retries, **
 
 ### Resonance
 
-Open `resonance.axrom` and choose **Play locally**. Start Starfall with **Space** or gamepad South. Use **Left/Right**, **A/D** or the stick to move. Turn the pair with **Q/E** or gamepad West/East. Hold **Down** or **S** to lower it. Tap **Up**, **W**, **Space** or gamepad South to drop it immediately. **F** or gamepad North pauses.
+Open `resonance.axrom` and choose **Play locally**. In **V13**, **Up** selects Single Song and **Down** draws a six-song Random Mix. Press **Down** again for another draw. Browse with **Left/Right**. To hear Dawn, move right once from Random. Keep going for Dusk, Night, Rush and Tour. In Single Song, move right five times from Starfall for Blue Hour, then try Marigold, Kite String and Bit Crush.
 
-Join four matching tiles edge to edge. The sweep turns them gold, then they burst one bar later. You can add tiles before the burst. To try a slower sweep, return to the title with **F** at results, then tap **E**, **Up**, **E**, **F** to change Quarter to Half.
+Use **Left/Right**, **A/D** or the stick to move. Turn the pair with **Q/E** or gamepad West/East. Hold **Down** or **S** to lower it. Tap **Up**, **W**, **Space** or gamepad South to drop it immediately. **F** or gamepad North pauses.
 
-**Two players** share a song and each get a board. Connect a gamepad, select **Change players on this PC**, choose **2 players**, then **Play locally**. The title starts on **Duet**. In **V12**, player one can tap **Q** or **West** to switch to **Versus**. Pick a song with **Left/Right**. Press **Space** on the keyboard and **South** on the pad to ready both players. Either player can pause both boards with **F** or **North**.
+Join four matching tiles edge to edge. The first full sweep outlines the group. The next clears it as the bar crosses the far edge. Add a matching tile before or on that edge to buy a full extra pass. To practice, press **F** on the solo title for Lesson and try drill four.
 
-In **Duet**, burst together or on consecutive beats to build a shared chain. In **Versus**, outscore your rival in each four-beat bar. Fill your well and your rival gets two bars. You return on the next downbeat. The most bars wins, with total points breaking ties. Ready up together for a rematch. To replay the same pairs, player one taps **Q** or **West** before readying up.
+**Two players** share the music and each get a board. After selecting two players in Console, P1 chooses the music and taps **Q / West** to switch between **Duet** and **Versus**. Press **Space** on the keyboard and **South** on the pad to ready both players. Either player can pause both boards with **F** or **North**.
+
+In **Duet**, burst together or on consecutive beats to build a shared chain. In **Versus**, outscore your rival in each four-beat bar. Fill your well and your rival gets two bars. You return on the next downbeat. The most bars wins, with total points breaking ties. Ready up for a fresh set to redraw Random. To repeat the music and pairs, P1 taps **Q / West** before readying up.
 
 ### Untitled Frontier RPG
 
-Open `untitled-frontier-rpg.axrom`. For the Brawler run, choose **Play locally**, set **Match settings → Seed** to **7** and start with Bran on an empty profile. Choose **Frostmere Shelf** and **Short** at the Board. Guard Wraps give a new Bran **Brace & Bash** in slot **1**. Existing heroes keep their saved bars.
+Open `untitled-frontier-rpg.axrom`. Choose **Play locally**, set **Match settings → Seed** to **7** and start with Bran on an empty profile. Press **M → 4 → R** to reach the Board, then **G → 1 → 6 → G** for Frostmere Shelf, Short. Head north to patrol 4. Press **1** when you see **Brace now**.
 
-Move with **WASD** and hold the **right mouse button** to look. Click a target or press **T** to cycle enemies. Use **1–8** for unlocked skills, **H** then a number to inspect, **G** to interact and **E** to close a panel.
+Move with **WASD** and hold the **right mouse button** to look. Click a target or press **T** to cycle enemies. Use **1–8** for unlocked skills and **G** to interact. Press **H → C** for Builds, **H → R** for the Trainer and **E** to close a panel.
+
+After freeing the moonray, choose your approach.
+
+- **Take the fight now.** Press **G** to fly to the Keeper. Brace with **1**, follow the Bash with **2** on pink.
+- **Change your build.** Press **T** at the ray to return to town. Choose Quick Hands with **H → C → D → G → E**. Press **M → 4 → R**, then **G → G** to Resume. Fly with **G**. Use **2** during Cinder Ritual and **1** on pink.
+
+After the Keeper, claim cache **6** and press **T** to return to town. On pure Bran, press **H → R → D → G → G → C → G → E** to make Dawn Brand heal with basic attacks at the pass.
 
 Press **G** at a Save Obelisk or Trailhead Beacon to save before leaving. For co-op, use **Play with friends** with one player per Console. Use test profiles with trusted players. A party save can replace everyone’s checkpoint, so agree before saving.
 
