@@ -2,7 +2,7 @@
 
 ## Play the latest builds
 
-**[Windows Console b2e516697972](https://github.com/nethercore-systems/nethercore-ax/releases/download/ax-playtest-b2e516697972/Nethercore-AX-Console-b2e516697972-windows-x64.zip)** · [How to play with friends](https://github.com/RobDavenport/ax-dogfood-releases/blob/main/PLAY.md#play-with-friends) · [Build d396091dd01348f1](https://github.com/RobDavenport/ax-dogfood-releases/releases/tag/ax-pack-d396091dd01348f1)
+**[Windows Console b2e516697972](https://github.com/nethercore-systems/nethercore-ax/releases/download/ax-playtest-b2e516697972/Nethercore-AX-Console-b2e516697972-windows-x64.zip)** · [How to play with friends](https://github.com/RobDavenport/ax-dogfood-releases/blob/main/PLAY.md#play-with-friends) · [Build 5125a035603ef49f](https://github.com/RobDavenport/ax-dogfood-releases/releases/tag/ax-pack-5125a035603ef49f)
 
 **Joining a friend?** Download just Console. Extract the ZIP, keep `ax-console.pair` beside `ax-console.exe`, then press **Ctrl+V** in **My games** to paste a private invite from a trusted host. Check the host and game before choosing **Play once**. The host sends the game.
 
@@ -10,19 +10,19 @@
 
 | Download one game | Try this first | Controls |
 | --- | --- | --- |
-| [Bankshot Bay](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-d396091dd01348f1/bankshot-bay.axrom) | Solo vs. bots or 2–4 drivers | In Battle, use W/S to choose a setting, A/D to change it and Space to start. Drive with W/S, turn with A/D, aim with the left/right arrows and fire with Space. |
-| [Bellpost Run](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-d396091dd01348f1/bellpost-run.axrom) | 1–4 player race | WASD to run and steer, Space to join, jump or vote for a rematch. |
-| [Cannonade Cup](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-d396091dd01348f1/cannonade-cup.axrom) | Solo vs. rival, hotseat or two devices | On the opening screen, F selects solo and E changes rivals. Space accepts the turn. Use the arrows to aim, then press Space to start power and again to fire. |
-| [Fantasy Fighter](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-d396091dd01348f1/fantasy-fighter.axrom) | Training, CPU and local versus | Click a mode, team slot and portrait, then Start. Enter twice starts Training. WASD moves, I/O/P attack and K calls your partner. Enter opens the match menu. |
-| [Kill Circuit](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-d396091dd01348f1/kill-circuit.axrom) | Solo vs. bot | In Practice, move Arena one step left from Skyfall for Lockhouse. F starts, WASD moves, mouse aims, left click fires and F8 resumes mouse look. |
-| [Night Shift](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-d396091dd01348f1/night-shift.axrom) | Solo or 2–4 co-op | WASD to walk, mouse to look, Space to interact, E for the torch, Q to drop the key, F to run, R to whistle. Expect flashing lights and sudden sounds. |
-| [Redline ZERO](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-d396091dd01348f1/overdrive.axrom) | Playground drift practice · 5 night roads | W to accelerate, A/D to steer, 5 for handbrake, Q for camera, F to recover, R to retry. Press 4 then 2 then F for the Playground hairpin. |
-| [Resonance](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-d396091dd01348f1/resonance.axrom) | Solo · beat-synced puzzle | Space starts. A/D move, Q/E turn, S lowers and Space drops the pair. F pauses. |
-| [Untitled Frontier RPG](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-d396091dd01348f1/untitled-frontier-rpg.axrom) | Solo or 2–4 co-op | WASD moves. Hold right mouse to look, click a target, use 1–8 for skills and G to interact. |
-| [UwU Golf!](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-d396091dd01348f1/uwu-golf.axrom) | Pirate Beach · 3 holes · solo or team scramble | A/D aim and W/S change club. Tap Left Shift to start, set power and strike on gold. In solo, press W + S before the first shot to practice hole 2 or 3. |
-| [XENOHAZARD](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-d396091dd01348f1/xenohazard.axrom) | 3 stages + 18 drills + 8 quick runs · 1 per Console, online 2–4 | Choose campaign and one local player. W/S selects a stage, C changes kit, Tab shows the plan and F deploys. WASD moves, mouse aims, left click fires, E steadies, R reloads. Hold F to use or C for your kit. Z parks or recalls D01. Hold X to leave. |
+| [Bankshot Bay](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-5125a035603ef49f/bankshot-bay.axrom) | Solo vs. bots or 2–4 drivers | In Battle, use W/S to choose a setting, A/D to change it and Space to start. Drive with W/S, turn with A/D, aim with the left/right arrows and fire with Space. |
+| [Bellpost Run](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-5125a035603ef49f/bellpost-run.axrom) | 1–4 player race | WASD to run and steer, Space to join, jump or vote for a rematch. |
+| [Cannonade Cup](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-5125a035603ef49f/cannonade-cup.axrom) | Solo vs. rival, hotseat or two devices | On the opening screen, F selects solo and E changes rivals. Space accepts the turn. Use the arrows to aim, then press Space to start power and again to fire. |
+| [Fantasy Fighter](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-5125a035603ef49f/fantasy-fighter.axrom) | Training, CPU and local versus | Click a mode, team slot and portrait, then Start. Enter twice starts Training. WASD moves, I/O/P attack and K calls your partner. Enter opens the match menu. |
+| [Kill Circuit](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-5125a035603ef49f/kill-circuit.axrom) | Solo vs. bot | In Practice, move Arena one step left from Skyfall for Lockhouse. F starts, WASD moves, mouse aims, left click fires and F8 resumes mouse look. |
+| [Night Shift](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-5125a035603ef49f/night-shift.axrom) | Solo or 2–4 co-op | WASD to walk, mouse to look, Space to interact, E for the torch, Q to drop the key, F to run, R to whistle. Expect flashing lights and sudden sounds. |
+| [Redline ZERO](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-5125a035603ef49f/overdrive.axrom) | Playground drift practice · 5 night roads | W to accelerate, A/D to steer, 5 for handbrake, Q for camera, F to recover, R to retry. Press 4 then 2 then F for the Playground hairpin. |
+| [Resonance](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-5125a035603ef49f/resonance.axrom) | Solo · beat-synced puzzle | Space starts. A/D move, Q/E turn, S lowers and Space drops the pair. F pauses. |
+| [Untitled Frontier RPG](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-5125a035603ef49f/untitled-frontier-rpg.axrom) | Solo or 2–4 co-op | WASD moves. Hold right mouse to look, click a target, use 1–8 for skills and G to interact. |
+| [UwU Golf!](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-5125a035603ef49f/uwu-golf.axrom) | Pirate Beach · 3 holes · solo or team scramble | A/D aim and W/S change club. Tap Left Shift to start, set power and strike on gold. In solo, press W + S before the first shot to practice hole 2 or 3. |
+| [XENOHAZARD](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-5125a035603ef49f/xenohazard.axrom) | 3 stages + 18 drills + 8 quick runs · 1 per Console, online 2–4 | Choose campaign and one local player. W/S selects a stage, C changes kit, Tab shows the plan and F deploys. WASD moves, mouse aims, left click fires, E steadies, R reloads. Hold F to use or C for your kit. Z parks or recalls D01. Hold X to leave. |
 
-[Console + all 11 games](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-d396091dd01348f1/AX-Playtest-b2e516697972-d396091dd01348f1.zip) · [All games only](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-d396091dd01348f1/AX-Games-b2e516697972-d396091dd01348f1.zip) · [Latest release](https://github.com/RobDavenport/ax-dogfood-releases/releases/latest)
+[Console + all 11 games](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-5125a035603ef49f/AX-Playtest-b2e516697972-5125a035603ef49f.zip) · [All games only](https://github.com/RobDavenport/ax-dogfood-releases/releases/download/ax-pack-5125a035603ef49f/AX-Games-b2e516697972-5125a035603ef49f.zip) · [Latest release](https://github.com/RobDavenport/ax-dogfood-releases/releases/latest)
 
 Choose Play locally in Battle for a duel against one bot. For **Fantasy Fighter** training, try `pair=1` and `dummy=5` for the reply drill. For **Kill Circuit** practice, try `duration_seconds=90`. For **Untitled Frontier RPG**, set **Seed** to `7` for the documented solo or co-op run. In **XENOHAZARD**, try `sensitivity=80` for shorter pointer travel. Enter each name and value separately under **Match settings → Game parameters → Add by name** where offered.
 
@@ -30,7 +30,7 @@ Use the same unsigned Windows x64 Console on both PCs. If you see **Invalid or u
 
 The cartridges passed startup and graphics checks on AX b2e516697972 and the linked Console. An Internet invite still needs a reachable host. Keep invites private.
 
-Pack SHA-256 `743481d172fe995e1172a3fd86b8dc4f1ace81624202dd634152b545c46cc1be`
+Pack SHA-256 `bc066714f4668b1d3471dfb1677365bb3fca4466e4b705724007764459275610`
 
 ## About
 
