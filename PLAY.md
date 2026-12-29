@@ -55,8 +55,10 @@ Open `xenohazard.axrom` and choose **campaign** with **one local player**. For t
 
 **One session, one report.** Allow about 10–12 minutes. If you have five minutes, play Outfall blind first. All three stages are unlocked.
 
-1. **Outfall** — Look for **BELLMOUTH 09** on the opening card. If a lift is already saved, press **V** once to try the first drill without replacing that save. Pick your kit and press **F** to deploy.
-2. **Sector drill** — Return to Outfall's card and tap **V** twice for **Drill 2/6 · Condensers**, then **F**. Take the south fork and follow one turbine feed out. Press **F** at the result to try the other side. **X** on the drill card restores the full stage.
+On fresh Outfall or either opening drill, hold **Tab** to compare kits. Tap **C** to change yours or **E** to vote for Rack, Clamp or Pass. Release **Tab** so P1 can press **F** to deploy. Skip the chart to keep the locker. **E** on its own changes Brood Alert on a fresh card. A saved lift keeps its kits and order.
+
+1. **Outfall** — Look for **INTAKE 09**. If a lift is already saved, press **V** once to try the first drill without replacing that save. Decide between the sluice and the winch before defending the pump.
+2. **Sector drill** — Return to Outfall's card and tap **V** twice for **Drill 2/6 · Condensers / Rime Line**, then **F**. Take the cold charge through the icehouse or send it down the rail. Press **F** at the result to try the other route. **X** on the drill card restores the full stage.
 3. **Last Light** — Fit the battery, stay within 9 m of the crawler and hold **F** to unload. Notice when you wait or lose track of it.
 4. **Burn Through** — Shoot the marked nests, watch your ammo and race the breach clock. You can finish after a missed seal.
 5. **Optional** — Tap **Z** on the list for **01 Switchback**, then **F** at its lift for **08 Backhaul**. Compare the bypass in **06 Cold Freight** or the exits in **07 Dead Letter**.
