@@ -97,6 +97,11 @@ Press **G** at a Save Obelisk or Trailhead Beacon to save before leaving. For co
 
 On the course, **A/D** aim and **W/S** change clubs. Tap **Left Shift** to start, set power and strike on gold. Hold Swing with **WASD** to set spin.
 
+**Tricks** · At Calico Cove, hold **Left Shift** alone until you see **Release for tricks**, then let go. From Dive + Skip, press **D** once to choose Hook Turn + Kick. Each golfer can change their pair before their first shot or in solo practice.
+
+- **Kick** · Tap **S** to set up. Tap **Left Shift** to start and again at 90% on mint. Tap **S**, then **W** on the return and press **Left Shift** on gold.
+- **Hook Turn** · Set the line with **W**. Hit full power, then tap **W**, then **D** on the return to turn right around the wreck.
+
 ### Optional presets
 
 Open **Match settings → Game parameters → Add by name**. Type each name exactly as shown and enter its value separately. These older cartridges do not list the names automatically.
