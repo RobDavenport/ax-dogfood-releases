@@ -27,7 +27,7 @@ An older Console may not read the new format. Verify the Console hash, download 
 | [Resonance](#resonance) | Start **Starfall** with **Space / South**. Press **Down** for a six-song Random Mix or **Up** for Single Song. **Left/Right** browses the list. | Connect a gamepad and select **Change players on this PC → 2 players → Play locally** for **Duet**. P1 taps **Q / West** for **Versus**. Ready up with **Space** and gamepad **South**. |
 | [Sky Rangers](#sky-rangers) | Choose **Play locally** at **1920×1080**. Press **Space / South** to enter the crew screen, choose a pilot with **A/D** or the stick, then press again to ready. | For 2–4 pilots, choose **Change players on this PC** first. Include a **Medic**. Duplicate pilots are fine. Everyone readies on their own device. |
 | [XENOHAZARD](#xenohazard) | Choose `campaign` with one local player. Press **V** on a stage card for sector drills and **E** for Brood Alert. Press **Z** for eight quick runs. | One human per Console; online squads of two to four use separate Consoles. |
-| [Untitled Frontier RPG](#untitled-frontier-rpg) | Choose `solo` with seed **7**. Take Bran to Frostmere Shelf and try a different build before the Keeper. | Choose **Play with friends** for `coop` with two to four players, one per Console. |
+| [Untitled Frontier RPG](#untitled-frontier-rpg) | Choose **Play locally** with an empty test profile and seed **7**. Press **K → 2 → E** for Elowen and walk north to Nima. | For 2–4 players, choose **Play with friends**. Use one player per Console and matching builds. |
 | [UwU Golf!](#uwu-golf) | Start all six holes at Calico Cove. To jump to **Ball Haul** (4–6), have P1 press **W + S** before anyone swings, release both keys and tap **Left Shift**. | For a scramble, select two players on this PC. One uses the keyboard and one uses the mouse. Vote on the next shot and confirm with Swing between holes. |
 
 ### Bankshot Bay
@@ -119,18 +119,21 @@ At results, press A to fly again or B to change crew. Any pilot can fly solo.
 
 ### Untitled Frontier RPG
 
-Open `untitled-frontier-rpg.axrom`. Choose **Play locally**, set **Match settings → Seed** to **7** and start with Bran on an empty profile. Press **M → 4 → R** to reach the Board, then **G → 1 → 6 → G** for Frostmere Shelf, Short. Head north to patrol 4. Press **1** when you see **Brace now**.
+Open `untitled-frontier-rpg.axrom`. Keep your old profile for the previous cartridge. Choose an **empty test profile**, **1 player on this PC** and **Match settings → Seed → 7**. Choose **Play locally**. For 2–4 players, use **Play with friends** on matching builds, one player per Console.
 
-Move with **WASD** and hold the **right mouse button** to look. Click a target or press **T** to cycle enemies. Use **1–8** for unlocked skills and **G** to interact. Press **H → C** for Builds, **H → R** for the Trainer and **E** to close a panel.
+**Lead Mallow to the mill**
 
-After freeing the moonray, choose your approach.
+1. Press **K → 2 → E** for Elowen. Walk north to Nima’s cart. Press **G → 1** and follow the west road to the flock.
+2. Bring the fleece to Rusk at Three Pens. Choose **1 Aegis**. Speak to him again and choose **1 Lead Mallow**.
+3. Take the cleared bank or cut through the grazing grounds. Stay within 12 m of Mallow. Cast **Aegis** before a hit or **Mend** afterward.
 
-- **Take the fight now.** Press **G** to fly to the Keeper. Brace with **1**, follow the Bash with **2** on pink.
-- **Change your build.** Press **T** at the ray to return to town. Choose Quick Hands with **H → C → D → G → E**. Press **M → 4 → R**, then **G → G** to Resume. Fly with **G**. Use **2** during Cinder Ritual and **1** on pink.
+**Try another healer.** On a fresh seed-7 profile, press **K → 5 → E** for Wren or **K → 6 → E** for Odo. Press **M → V → 1 → G** to preview Frostmere Shelf. Select **Short** with **6** if needed, then press **G** to depart on route **41437**.
 
-After the Keeper, claim cache **6** and press **T** to return to town. On pure Bran, press **H → R → D → G → G → C → G → E** to make Dawn Brand heal with basic attacks at the pass.
+- **Fight.** Move with **WASD** or click the ground. Drag with the right mouse button to turn. Click a foe or press **T** to select one. Stop in range to attack. Use **1–8** for skills. Hover over a skill to see what it does or why it’s locked. **G** confirms. **E** backs out or swaps weapons between fights.
+- **Skills.** Press **K**. Drag a skill onto the bar or select it and press **1–8**. Inside Skills, use **H** for heroes, **R** for a second calling, **T** for weapons, **C** for sets, **M** for ranks and **V** to undo a layout change. Outside Skills, **H** opens the guide.
+- **Travel.** Open the local map with **M**. Press **G** to pin a flag, **R** to travel together, **V** for regions or **Space** for the town chart.
 
-Press **G** at a Save Obelisk or Trailhead Beacon to save before leaving. For co-op, use **Play with friends** with one player per Console. Use test profiles with trusted players. A party save can replace everyone’s checkpoint, so agree before saving.
+**Save before quitting.** Each profile holds one checkpoint. P1 saves for the party, so agree before replacing a checkpoint. At the market Obelisk, everyone must be in the market before P1 can save or restore. Press **G** at an Obelisk or Beacon, or **G → 3** at a valley flag. Quitting alone does not save. This build loads FR5–FR8. It writes FR8 (625 bytes) or FR9 (638 bytes with valley progress). **The previous cartridge can’t read either new save.**
 
 ### UwU Golf!
 
